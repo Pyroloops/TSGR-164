@@ -1,0 +1,6 @@
+opencv-python-headless>=4.5
+numpy>=1.21
+scikit-image>=0.19
+networkx>=2.6
+scipy>=1.7
+matplotlib>=3.4
