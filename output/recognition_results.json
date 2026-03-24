@@ -1,0 +1,6781 @@
+{
+  "system": "TSGR-164",
+  "script": "Vatteluttu",
+  "plate_image": "plate.png",
+  "plate_size": {
+    "width": 1064,
+    "height": 216
+  },
+  "total_characters": 243,
+  "text_lines": 9,
+  "mean_confidence": 0.8058,
+  "median_confidence": 0.8446,
+  "reading_order_sequence": [
+    "image (71)",
+    "image (54)",
+    "image (94)",
+    "image (39)",
+    "image (20)",
+    "image (76)",
+    "image (63)",
+    "image (20)",
+    "image (17)",
+    "image (68)",
+    "image (114)",
+    "image (90)",
+    "image (84)",
+    "image (21)",
+    "image (33)",
+    "image (17)",
+    "image (29)",
+    "image (147)",
+    "image (69)",
+    "image (28)",
+    "image (19)",
+    "image (33)",
+    "image (8)",
+    "image (95)",
+    "image (144)",
+    "image (115)",
+    "image (60)",
+    "image (163)",
+    "image (23)",
+    "image (138)",
+    "image (124)",
+    "image (33)",
+    "image (19)",
+    "image (148)",
+    "image (140)",
+    "image (76)",
+    "image (137)",
+    "image (141)",
+    "image (85)",
+    "image (59)",
+    "image (3)",
+    "image (20)",
+    "image (12)",
+    "image (7)",
+    "image (2)",
+    "image (138)",
+    "image (116)",
+    "image (17)",
+    "image (138)",
+    "image (28)",
+    "image (140)",
+    "image (18)",
+    "image (44)",
+    "image (123)",
+    "image (26)",
+    "image (71)",
+    "image (8)",
+    "image (140)",
+    "image (109)",
+    "image (131)",
+    "image (28)",
+    "image (140)",
+    "image (27)",
+    "image (28)",
+    "image (19)",
+    "image (148)",
+    "image (140)",
+    "image (20)",
+    "image (138)",
+    "image (137)",
+    "image (2)",
+    "image (28)",
+    "image (71)",
+    "image (140)",
+    "image (157)",
+    "image (116)",
+    "image (71)",
+    "image (160)",
+    "image (38)",
+    "image (158)",
+    "image (131)",
+    "image (68)",
+    "image (135)",
+    "image (2)",
+    "image (27)",
+    "image (138)",
+    "image (145)",
+    "image (115)",
+    "image (23)",
+    "image (111)",
+    "image (19)",
+    "image (21)",
+    "image (54)",
+    "image (8)",
+    "image (41)",
+    "image (115)",
+    "image (28)",
+    "image (96)",
+    "image (20)",
+    "image (71)",
+    "image (138)",
+    "image (94)",
+    "image (109)",
+    "image (88)",
+    "image (100)",
+    "image (140)",
+    "image (15)",
+    "image (111)",
+    "image (69)",
+    "image (138)",
+    "image (38)",
+    "image (138)",
+    "image (79)",
+    "image (140)",
+    "image (140)",
+    "image (41)",
+    "image (71)",
+    "image (117)",
+    "image (19)",
+    "image (6)",
+    "image (82)",
+    "image (27)",
+    "image (104)",
+    "image (77)",
+    "image (3)",
+    "image (71)",
+    "image (23)",
+    "image (138)",
+    "image (123)",
+    "image (28)",
+    "image (60)",
+    "image (116)",
+    "image (115)",
+    "image (137)",
+    "image (85)",
+    "image (54)",
+    "image (41)",
+    "image (18)",
+    "image (14)",
+    "image (95)",
+    "image (140)",
+    "image (8)",
+    "image (153)",
+    "image (157)",
+    "image (38)",
+    "image (110)",
+    "image (97)",
+    "image (140)",
+    "image (158)",
+    "image (115)",
+    "image (115)",
+    "image (116)",
+    "image (85)",
+    "image (115)",
+    "image (106)",
+    "image (28)",
+    "image (140)",
+    "image (108)",
+    "image (38)",
+    "image (138)",
+    "image (55)",
+    "image (95)",
+    "image (148)",
+    "image (8)",
+    "image (138)",
+    "image (113)",
+    "image (95)",
+    "image (71)",
+    "image (95)",
+    "image (115)",
+    "image (64)",
+    "image (33)",
+    "image (158)",
+    "image (138)",
+    "image (14)",
+    "image (28)",
+    "image (17)",
+    "image (30)",
+    "image (18)",
+    "image (32)",
+    "image (27)",
+    "image (52)",
+    "image (27)",
+    "image (26)",
+    "image (28)",
+    "image (99)",
+    "image (96)",
+    "image (41)",
+    "image (28)",
+    "image (99)",
+    "image (160)",
+    "image (148)",
+    "image (8)",
+    "image (22)",
+    "image (52)",
+    "image (38)",
+    "image (4)",
+    "image (61)",
+    "image (115)",
+    "image (5)",
+    "image (35)",
+    "image (116)",
+    "image (20)",
+    "image (129)",
+    "image (104)",
+    "image (60)",
+    "image (138)",
+    "image (140)",
+    "image (3)",
+    "image (28)",
+    "image (20)",
+    "image (20)",
+    "image (161)",
+    "image (115)",
+    "image (20)",
+    "image (81)",
+    "image (40)",
+    "image (140)",
+    "image (124)",
+    "image (87)",
+    "image (125)",
+    "image (140)",
+    "image (96)",
+    "image (129)",
+    "image (44)",
+    "image (104)",
+    "image (38)",
+    "image (140)",
+    "image (20)",
+    "image (27)",
+    "image (140)",
+    "image (115)",
+    "image (72)",
+    "image (101)",
+    "image (14)",
+    "image (115)",
+    "image (3)",
+    "image (3)",
+    "image (138)",
+    "image (20)",
+    "image (123)",
+    "image (20)",
+    "image (28)"
+  ],
+  "characters": [
+    {
+      "char_idx": 1,
+      "line": 1,
+      "pos_in_line": 1,
+      "bbox": {
+        "x": 0,
+        "y": 6,
+        "w": 7,
+        "h": 21
+      },
+      "glyph_id": "image (71)",
+      "confidence": 0.7584,
+      "top3_matches": [
+        {
+          "glyph_id": "image (71)",
+          "score": 0.7584
+        },
+        {
+          "glyph_id": "image (17)",
+          "score": 0.6729
+        },
+        {
+          "glyph_id": "image (161)",
+          "score": 0.6701
+        }
+      ]
+    },
+    {
+      "char_idx": 2,
+      "line": 1,
+      "pos_in_line": 2,
+      "bbox": {
+        "x": 16,
+        "y": 6,
+        "w": 29,
+        "h": 21
+      },
+      "glyph_id": "image (54)",
+      "confidence": 0.8977,
+      "top3_matches": [
+        {
+          "glyph_id": "image (54)",
+          "score": 0.8977
+        },
+        {
+          "glyph_id": "image (20)",
+          "score": 0.8868
+        },
+        {
+          "glyph_id": "image (88)",
+          "score": 0.8623
+        }
+      ]
+    },
+    {
+      "char_idx": 3,
+      "line": 1,
+      "pos_in_line": 3,
+      "bbox": {
+        "x": 47,
+        "y": 6,
+        "w": 14,
+        "h": 18
+      },
+      "glyph_id": "image (94)",
+      "confidence": 0.8914,
+      "top3_matches": [
+        {
+          "glyph_id": "image (94)",
+          "score": 0.8914
+        },
+        {
+          "glyph_id": "image (86)",
+          "score": 0.8741
+        },
+        {
+          "glyph_id": "image (96)",
+          "score": 0.8592
+        }
+      ]
+    },
+    {
+      "char_idx": 4,
+      "line": 1,
+      "pos_in_line": 4,
+      "bbox": {
+        "x": 64,
+        "y": 6,
+        "w": 15,
+        "h": 18
+      },
+      "glyph_id": "image (39)",
+      "confidence": 0.9197,
+      "top3_matches": [
+        {
+          "glyph_id": "image (39)",
+          "score": 0.9197
+        },
+        {
+          "glyph_id": "image (139)",
+          "score": 0.9106
+        },
+        {
+          "glyph_id": "image (52)",
+          "score": 0.9089
+        }
+      ]
+    },
+    {
+      "char_idx": 5,
+      "line": 1,
+      "pos_in_line": 5,
+      "bbox": {
+        "x": 81,
+        "y": 6,
+        "w": 82,
+        "h": 21
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.7201,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.7201
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.7118
+        },
+        {
+          "glyph_id": "image (88)",
+          "score": 0.6941
+        }
+      ]
+    },
+    {
+      "char_idx": 6,
+      "line": 1,
+      "pos_in_line": 6,
+      "bbox": {
+        "x": 167,
+        "y": 10,
+        "w": 16,
+        "h": 17
+      },
+      "glyph_id": "image (76)",
+      "confidence": 0.8653,
+      "top3_matches": [
+        {
+          "glyph_id": "image (76)",
+          "score": 0.8653
+        },
+        {
+          "glyph_id": "image (31)",
+          "score": 0.8399
+        },
+        {
+          "glyph_id": "image (12)",
+          "score": 0.8325
+        }
+      ]
+    },
+    {
+      "char_idx": 7,
+      "line": 1,
+      "pos_in_line": 7,
+      "bbox": {
+        "x": 186,
+        "y": 6,
+        "w": 26,
+        "h": 19
+      },
+      "glyph_id": "image (63)",
+      "confidence": 0.9139,
+      "top3_matches": [
+        {
+          "glyph_id": "image (63)",
+          "score": 0.9139
+        },
+        {
+          "glyph_id": "image (113)",
+          "score": 0.9064
+        },
+        {
+          "glyph_id": "image (3)",
+          "score": 0.8933
+        }
+      ]
+    },
+    {
+      "char_idx": 8,
+      "line": 1,
+      "pos_in_line": 8,
+      "bbox": {
+        "x": 216,
+        "y": 6,
+        "w": 86,
+        "h": 21
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.8061,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.8061
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.7768
+        },
+        {
+          "glyph_id": "image (41)",
+          "score": 0.7723
+        }
+      ]
+    },
+    {
+      "char_idx": 9,
+      "line": 1,
+      "pos_in_line": 9,
+      "bbox": {
+        "x": 304,
+        "y": 9,
+        "w": 16,
+        "h": 15
+      },
+      "glyph_id": "image (17)",
+      "confidence": 0.7776,
+      "top3_matches": [
+        {
+          "glyph_id": "image (17)",
+          "score": 0.7776
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.7491
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.7255
+        }
+      ]
+    },
+    {
+      "char_idx": 10,
+      "line": 1,
+      "pos_in_line": 10,
+      "bbox": {
+        "x": 322,
+        "y": 9,
+        "w": 15,
+        "h": 18
+      },
+      "glyph_id": "image (68)",
+      "confidence": 0.9372,
+      "top3_matches": [
+        {
+          "glyph_id": "image (68)",
+          "score": 0.9372
+        },
+        {
+          "glyph_id": "image (81)",
+          "score": 0.9268
+        },
+        {
+          "glyph_id": "image (160)",
+          "score": 0.9091
+        }
+      ]
+    },
+    {
+      "char_idx": 11,
+      "line": 1,
+      "pos_in_line": 11,
+      "bbox": {
+        "x": 340,
+        "y": 6,
+        "w": 10,
+        "h": 21
+      },
+      "glyph_id": "image (114)",
+      "confidence": 0.9109,
+      "top3_matches": [
+        {
+          "glyph_id": "image (114)",
+          "score": 0.9109
+        },
+        {
+          "glyph_id": "image (130)",
+          "score": 0.8958
+        },
+        {
+          "glyph_id": "image (31)",
+          "score": 0.8874
+        }
+      ]
+    },
+    {
+      "char_idx": 12,
+      "line": 1,
+      "pos_in_line": 12,
+      "bbox": {
+        "x": 359,
+        "y": 10,
+        "w": 25,
+        "h": 16
+      },
+      "glyph_id": "image (90)",
+      "confidence": 0.9084,
+      "top3_matches": [
+        {
+          "glyph_id": "image (90)",
+          "score": 0.9084
+        },
+        {
+          "glyph_id": "image (40)",
+          "score": 0.908
+        },
+        {
+          "glyph_id": "image (52)",
+          "score": 0.8997
+        }
+      ]
+    },
+    {
+      "char_idx": 13,
+      "line": 1,
+      "pos_in_line": 13,
+      "bbox": {
+        "x": 388,
+        "y": 7,
+        "w": 45,
+        "h": 20
+      },
+      "glyph_id": "image (84)",
+      "confidence": 0.8978,
+      "top3_matches": [
+        {
+          "glyph_id": "image (84)",
+          "score": 0.8978
+        },
+        {
+          "glyph_id": "image (29)",
+          "score": 0.8963
+        },
+        {
+          "glyph_id": "image (112)",
+          "score": 0.8933
+        }
+      ]
+    },
+    {
+      "char_idx": 14,
+      "line": 1,
+      "pos_in_line": 14,
+      "bbox": {
+        "x": 436,
+        "y": 6,
+        "w": 9,
+        "h": 20
+      },
+      "glyph_id": "image (21)",
+      "confidence": 0.8297,
+      "top3_matches": [
+        {
+          "glyph_id": "image (21)",
+          "score": 0.8297
+        },
+        {
+          "glyph_id": "image (3)",
+          "score": 0.8121
+        },
+        {
+          "glyph_id": "image (5)",
+          "score": 0.808
+        }
+      ]
+    },
+    {
+      "char_idx": 15,
+      "line": 1,
+      "pos_in_line": 15,
+      "bbox": {
+        "x": 447,
+        "y": 6,
+        "w": 42,
+        "h": 20
+      },
+      "glyph_id": "image (33)",
+      "confidence": 0.6811,
+      "top3_matches": [
+        {
+          "glyph_id": "image (33)",
+          "score": 0.6811
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.6223
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6066
+        }
+      ]
+    },
+    {
+      "char_idx": 16,
+      "line": 1,
+      "pos_in_line": 16,
+      "bbox": {
+        "x": 492,
+        "y": 7,
+        "w": 17,
+        "h": 15
+      },
+      "glyph_id": "image (17)",
+      "confidence": 0.7361,
+      "top3_matches": [
+        {
+          "glyph_id": "image (17)",
+          "score": 0.7361
+        },
+        {
+          "glyph_id": "image (13)",
+          "score": 0.7125
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.6963
+        }
+      ]
+    },
+    {
+      "char_idx": 17,
+      "line": 1,
+      "pos_in_line": 17,
+      "bbox": {
+        "x": 512,
+        "y": 8,
+        "w": 87,
+        "h": 18
+      },
+      "glyph_id": "image (29)",
+      "confidence": 0.8824,
+      "top3_matches": [
+        {
+          "glyph_id": "image (29)",
+          "score": 0.8824
+        },
+        {
+          "glyph_id": "image (110)",
+          "score": 0.8806
+        },
+        {
+          "glyph_id": "image (121)",
+          "score": 0.8793
+        }
+      ]
+    },
+    {
+      "char_idx": 18,
+      "line": 1,
+      "pos_in_line": 18,
+      "bbox": {
+        "x": 604,
+        "y": 9,
+        "w": 16,
+        "h": 15
+      },
+      "glyph_id": "image (147)",
+      "confidence": 0.9221,
+      "top3_matches": [
+        {
+          "glyph_id": "image (147)",
+          "score": 0.9221
+        },
+        {
+          "glyph_id": "image (131)",
+          "score": 0.9052
+        },
+        {
+          "glyph_id": "image (117)",
+          "score": 0.9025
+        }
+      ]
+    },
+    {
+      "char_idx": 19,
+      "line": 1,
+      "pos_in_line": 19,
+      "bbox": {
+        "x": 625,
+        "y": 6,
+        "w": 15,
+        "h": 20
+      },
+      "glyph_id": "image (69)",
+      "confidence": 0.8383,
+      "top3_matches": [
+        {
+          "glyph_id": "image (69)",
+          "score": 0.8383
+        },
+        {
+          "glyph_id": "image (60)",
+          "score": 0.8293
+        },
+        {
+          "glyph_id": "image (23)",
+          "score": 0.824
+        }
+      ]
+    },
+    {
+      "char_idx": 20,
+      "line": 1,
+      "pos_in_line": 20,
+      "bbox": {
+        "x": 644,
+        "y": 6,
+        "w": 15,
+        "h": 19
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.7788,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.7788
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.5444
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.4259
+        }
+      ]
+    },
+    {
+      "char_idx": 21,
+      "line": 1,
+      "pos_in_line": 21,
+      "bbox": {
+        "x": 661,
+        "y": 9,
+        "w": 24,
+        "h": 15
+      },
+      "glyph_id": "image (19)",
+      "confidence": 0.4413,
+      "top3_matches": [
+        {
+          "glyph_id": "image (19)",
+          "score": 0.4413
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.4222
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.4115
+        }
+      ]
+    },
+    {
+      "char_idx": 22,
+      "line": 1,
+      "pos_in_line": 22,
+      "bbox": {
+        "x": 689,
+        "y": 8,
+        "w": 17,
+        "h": 13
+      },
+      "glyph_id": "image (33)",
+      "confidence": 0.6153,
+      "top3_matches": [
+        {
+          "glyph_id": "image (33)",
+          "score": 0.6153
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6009
+        },
+        {
+          "glyph_id": "image (14)",
+          "score": 0.59
+        }
+      ]
+    },
+    {
+      "char_idx": 23,
+      "line": 1,
+      "pos_in_line": 23,
+      "bbox": {
+        "x": 709,
+        "y": 10,
+        "w": 36,
+        "h": 14
+      },
+      "glyph_id": "image (8)",
+      "confidence": 0.8311,
+      "top3_matches": [
+        {
+          "glyph_id": "image (8)",
+          "score": 0.8311
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8297
+        },
+        {
+          "glyph_id": "image (111)",
+          "score": 0.8266
+        }
+      ]
+    },
+    {
+      "char_idx": 24,
+      "line": 1,
+      "pos_in_line": 24,
+      "bbox": {
+        "x": 747,
+        "y": 6,
+        "w": 37,
+        "h": 21
+      },
+      "glyph_id": "image (95)",
+      "confidence": 0.8472,
+      "top3_matches": [
+        {
+          "glyph_id": "image (95)",
+          "score": 0.8472
+        },
+        {
+          "glyph_id": "image (98)",
+          "score": 0.8147
+        },
+        {
+          "glyph_id": "image (108)",
+          "score": 0.8053
+        }
+      ]
+    },
+    {
+      "char_idx": 25,
+      "line": 1,
+      "pos_in_line": 25,
+      "bbox": {
+        "x": 785,
+        "y": 6,
+        "w": 61,
+        "h": 21
+      },
+      "glyph_id": "image (144)",
+      "confidence": 0.9227,
+      "top3_matches": [
+        {
+          "glyph_id": "image (144)",
+          "score": 0.9227
+        },
+        {
+          "glyph_id": "image (163)",
+          "score": 0.9049
+        },
+        {
+          "glyph_id": "image (143)",
+          "score": 0.9005
+        }
+      ]
+    },
+    {
+      "char_idx": 26,
+      "line": 1,
+      "pos_in_line": 26,
+      "bbox": {
+        "x": 850,
+        "y": 10,
+        "w": 14,
+        "h": 17
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.7691,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.7691
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.7239
+        },
+        {
+          "glyph_id": "image (33)",
+          "score": 0.711
+        }
+      ]
+    },
+    {
+      "char_idx": 27,
+      "line": 1,
+      "pos_in_line": 27,
+      "bbox": {
+        "x": 870,
+        "y": 8,
+        "w": 40,
+        "h": 19
+      },
+      "glyph_id": "image (60)",
+      "confidence": 0.8251,
+      "top3_matches": [
+        {
+          "glyph_id": "image (60)",
+          "score": 0.8251
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.823
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.8187
+        }
+      ]
+    },
+    {
+      "char_idx": 28,
+      "line": 1,
+      "pos_in_line": 28,
+      "bbox": {
+        "x": 916,
+        "y": 9,
+        "w": 16,
+        "h": 13
+      },
+      "glyph_id": "image (163)",
+      "confidence": 0.962,
+      "top3_matches": [
+        {
+          "glyph_id": "image (163)",
+          "score": 0.962
+        },
+        {
+          "glyph_id": "image (103)",
+          "score": 0.9339
+        },
+        {
+          "glyph_id": "image (24)",
+          "score": 0.9307
+        }
+      ]
+    },
+    {
+      "char_idx": 29,
+      "line": 1,
+      "pos_in_line": 29,
+      "bbox": {
+        "x": 933,
+        "y": 8,
+        "w": 22,
+        "h": 19
+      },
+      "glyph_id": "image (23)",
+      "confidence": 0.7903,
+      "top3_matches": [
+        {
+          "glyph_id": "image (23)",
+          "score": 0.7903
+        },
+        {
+          "glyph_id": "image (98)",
+          "score": 0.7901
+        },
+        {
+          "glyph_id": "image (69)",
+          "score": 0.7853
+        }
+      ]
+    },
+    {
+      "char_idx": 30,
+      "line": 1,
+      "pos_in_line": 30,
+      "bbox": {
+        "x": 957,
+        "y": 11,
+        "w": 21,
+        "h": 13
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.7601,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.7601
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.7438
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7385
+        }
+      ]
+    },
+    {
+      "char_idx": 31,
+      "line": 1,
+      "pos_in_line": 31,
+      "bbox": {
+        "x": 992,
+        "y": 11,
+        "w": 15,
+        "h": 14
+      },
+      "glyph_id": "image (124)",
+      "confidence": 0.8267,
+      "top3_matches": [
+        {
+          "glyph_id": "image (124)",
+          "score": 0.8267
+        },
+        {
+          "glyph_id": "image (125)",
+          "score": 0.8099
+        },
+        {
+          "glyph_id": "image (50)",
+          "score": 0.8026
+        }
+      ]
+    },
+    {
+      "char_idx": 32,
+      "line": 1,
+      "pos_in_line": 32,
+      "bbox": {
+        "x": 1009,
+        "y": 7,
+        "w": 37,
+        "h": 20
+      },
+      "glyph_id": "image (33)",
+      "confidence": 0.6872,
+      "top3_matches": [
+        {
+          "glyph_id": "image (33)",
+          "score": 0.6872
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6194
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.6193
+        }
+      ]
+    },
+    {
+      "char_idx": 33,
+      "line": 2,
+      "pos_in_line": 1,
+      "bbox": {
+        "x": 0,
+        "y": 27,
+        "w": 7,
+        "h": 18
+      },
+      "glyph_id": "image (19)",
+      "confidence": 0.4504,
+      "top3_matches": [
+        {
+          "glyph_id": "image (19)",
+          "score": 0.4504
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.4307
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.4206
+        }
+      ]
+    },
+    {
+      "char_idx": 34,
+      "line": 2,
+      "pos_in_line": 2,
+      "bbox": {
+        "x": 27,
+        "y": 27,
+        "w": 17,
+        "h": 18
+      },
+      "glyph_id": "image (148)",
+      "confidence": 0.8132,
+      "top3_matches": [
+        {
+          "glyph_id": "image (148)",
+          "score": 0.8132
+        },
+        {
+          "glyph_id": "image (90)",
+          "score": 0.8089
+        },
+        {
+          "glyph_id": "image (21)",
+          "score": 0.8018
+        }
+      ]
+    },
+    {
+      "char_idx": 35,
+      "line": 2,
+      "pos_in_line": 3,
+      "bbox": {
+        "x": 47,
+        "y": 31,
+        "w": 19,
+        "h": 14
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.7202,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7202
+        },
+        {
+          "glyph_id": "image (164)",
+          "score": 0.7138
+        },
+        {
+          "glyph_id": "image (60)",
+          "score": 0.6892
+        }
+      ]
+    },
+    {
+      "char_idx": 36,
+      "line": 2,
+      "pos_in_line": 4,
+      "bbox": {
+        "x": 69,
+        "y": 32,
+        "w": 9,
+        "h": 13
+      },
+      "glyph_id": "image (76)",
+      "confidence": 0.8739,
+      "top3_matches": [
+        {
+          "glyph_id": "image (76)",
+          "score": 0.8739
+        },
+        {
+          "glyph_id": "image (135)",
+          "score": 0.8731
+        },
+        {
+          "glyph_id": "image (73)",
+          "score": 0.8655
+        }
+      ]
+    },
+    {
+      "char_idx": 37,
+      "line": 2,
+      "pos_in_line": 5,
+      "bbox": {
+        "x": 86,
+        "y": 27,
+        "w": 39,
+        "h": 18
+      },
+      "glyph_id": "image (137)",
+      "confidence": 0.9243,
+      "top3_matches": [
+        {
+          "glyph_id": "image (137)",
+          "score": 0.9243
+        },
+        {
+          "glyph_id": "image (43)",
+          "score": 0.9103
+        },
+        {
+          "glyph_id": "image (124)",
+          "score": 0.8978
+        }
+      ]
+    },
+    {
+      "char_idx": 38,
+      "line": 2,
+      "pos_in_line": 6,
+      "bbox": {
+        "x": 142,
+        "y": 27,
+        "w": 26,
+        "h": 18
+      },
+      "glyph_id": "image (141)",
+      "confidence": 0.8881,
+      "top3_matches": [
+        {
+          "glyph_id": "image (141)",
+          "score": 0.8881
+        },
+        {
+          "glyph_id": "image (102)",
+          "score": 0.8871
+        },
+        {
+          "glyph_id": "image (3)",
+          "score": 0.8833
+        }
+      ]
+    },
+    {
+      "char_idx": 39,
+      "line": 2,
+      "pos_in_line": 7,
+      "bbox": {
+        "x": 169,
+        "y": 29,
+        "w": 23,
+        "h": 16
+      },
+      "glyph_id": "image (85)",
+      "confidence": 0.9194,
+      "top3_matches": [
+        {
+          "glyph_id": "image (85)",
+          "score": 0.9194
+        },
+        {
+          "glyph_id": "image (43)",
+          "score": 0.9148
+        },
+        {
+          "glyph_id": "image (160)",
+          "score": 0.9142
+        }
+      ]
+    },
+    {
+      "char_idx": 40,
+      "line": 2,
+      "pos_in_line": 8,
+      "bbox": {
+        "x": 196,
+        "y": 28,
+        "w": 11,
+        "h": 17
+      },
+      "glyph_id": "image (59)",
+      "confidence": 0.7628,
+      "top3_matches": [
+        {
+          "glyph_id": "image (59)",
+          "score": 0.7628
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.7269
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.7189
+        }
+      ]
+    },
+    {
+      "char_idx": 41,
+      "line": 2,
+      "pos_in_line": 9,
+      "bbox": {
+        "x": 211,
+        "y": 27,
+        "w": 41,
+        "h": 18
+      },
+      "glyph_id": "image (3)",
+      "confidence": 0.9351,
+      "top3_matches": [
+        {
+          "glyph_id": "image (3)",
+          "score": 0.9351
+        },
+        {
+          "glyph_id": "image (108)",
+          "score": 0.9072
+        },
+        {
+          "glyph_id": "image (53)",
+          "score": 0.8992
+        }
+      ]
+    },
+    {
+      "char_idx": 42,
+      "line": 2,
+      "pos_in_line": 10,
+      "bbox": {
+        "x": 254,
+        "y": 27,
+        "w": 73,
+        "h": 18
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.9191,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.9191
+        }
+      ]
+    },
+    {
+      "char_idx": 43,
+      "line": 2,
+      "pos_in_line": 11,
+      "bbox": {
+        "x": 332,
+        "y": 31,
+        "w": 23,
+        "h": 14
+      },
+      "glyph_id": "image (12)",
+      "confidence": 0.8917,
+      "top3_matches": [
+        {
+          "glyph_id": "image (12)",
+          "score": 0.8917
+        },
+        {
+          "glyph_id": "image (131)",
+          "score": 0.886
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8746
+        }
+      ]
+    },
+    {
+      "char_idx": 44,
+      "line": 2,
+      "pos_in_line": 12,
+      "bbox": {
+        "x": 361,
+        "y": 31,
+        "w": 16,
+        "h": 14
+      },
+      "glyph_id": "image (7)",
+      "confidence": 0.94,
+      "top3_matches": [
+        {
+          "glyph_id": "image (7)",
+          "score": 0.94
+        },
+        {
+          "glyph_id": "image (73)",
+          "score": 0.9203
+        },
+        {
+          "glyph_id": "image (132)",
+          "score": 0.906
+        }
+      ]
+    },
+    {
+      "char_idx": 45,
+      "line": 2,
+      "pos_in_line": 13,
+      "bbox": {
+        "x": 380,
+        "y": 30,
+        "w": 22,
+        "h": 15
+      },
+      "glyph_id": "image (2)",
+      "confidence": 0.7892,
+      "top3_matches": [
+        {
+          "glyph_id": "image (2)",
+          "score": 0.7892
+        },
+        {
+          "glyph_id": "image (46)",
+          "score": 0.7824
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.7819
+        }
+      ]
+    },
+    {
+      "char_idx": 46,
+      "line": 2,
+      "pos_in_line": 14,
+      "bbox": {
+        "x": 406,
+        "y": 27,
+        "w": 26,
+        "h": 18
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.8446,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8446
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.8308
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8265
+        }
+      ]
+    },
+    {
+      "char_idx": 47,
+      "line": 2,
+      "pos_in_line": 15,
+      "bbox": {
+        "x": 438,
+        "y": 31,
+        "w": 23,
+        "h": 14
+      },
+      "glyph_id": "image (116)",
+      "confidence": 0.8546,
+      "top3_matches": [
+        {
+          "glyph_id": "image (116)",
+          "score": 0.8546
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.8526
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8432
+        }
+      ]
+    },
+    {
+      "char_idx": 48,
+      "line": 2,
+      "pos_in_line": 16,
+      "bbox": {
+        "x": 462,
+        "y": 32,
+        "w": 28,
+        "h": 13
+      },
+      "glyph_id": "image (17)",
+      "confidence": 0.6476,
+      "top3_matches": [
+        {
+          "glyph_id": "image (17)",
+          "score": 0.6476
+        },
+        {
+          "glyph_id": "image (161)",
+          "score": 0.6414
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.6379
+        }
+      ]
+    },
+    {
+      "char_idx": 49,
+      "line": 2,
+      "pos_in_line": 17,
+      "bbox": {
+        "x": 495,
+        "y": 30,
+        "w": 36,
+        "h": 15
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.807,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.807
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7977
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.7805
+        }
+      ]
+    },
+    {
+      "char_idx": 50,
+      "line": 2,
+      "pos_in_line": 18,
+      "bbox": {
+        "x": 538,
+        "y": 31,
+        "w": 43,
+        "h": 14
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.4194,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.4194
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.416
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.4066
+        }
+      ]
+    },
+    {
+      "char_idx": 51,
+      "line": 2,
+      "pos_in_line": 19,
+      "bbox": {
+        "x": 586,
+        "y": 29,
+        "w": 27,
+        "h": 16
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.8245,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.8245
+        },
+        {
+          "glyph_id": "image (32)",
+          "score": 0.8074
+        },
+        {
+          "glyph_id": "image (34)",
+          "score": 0.7999
+        }
+      ]
+    },
+    {
+      "char_idx": 52,
+      "line": 2,
+      "pos_in_line": 20,
+      "bbox": {
+        "x": 616,
+        "y": 30,
+        "w": 16,
+        "h": 15
+      },
+      "glyph_id": "image (18)",
+      "confidence": 0.8764,
+      "top3_matches": [
+        {
+          "glyph_id": "image (18)",
+          "score": 0.8764
+        },
+        {
+          "glyph_id": "image (162)",
+          "score": 0.8748
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.8706
+        }
+      ]
+    },
+    {
+      "char_idx": 53,
+      "line": 2,
+      "pos_in_line": 21,
+      "bbox": {
+        "x": 636,
+        "y": 32,
+        "w": 14,
+        "h": 13
+      },
+      "glyph_id": "image (44)",
+      "confidence": 0.8923,
+      "top3_matches": [
+        {
+          "glyph_id": "image (44)",
+          "score": 0.8923
+        },
+        {
+          "glyph_id": "image (68)",
+          "score": 0.8423
+        }
+      ]
+    },
+    {
+      "char_idx": 54,
+      "line": 2,
+      "pos_in_line": 22,
+      "bbox": {
+        "x": 656,
+        "y": 28,
+        "w": 33,
+        "h": 17
+      },
+      "glyph_id": "image (123)",
+      "confidence": 0.5597,
+      "top3_matches": [
+        {
+          "glyph_id": "image (123)",
+          "score": 0.5597
+        },
+        {
+          "glyph_id": "image (71)",
+          "score": 0.5572
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.5551
+        }
+      ]
+    },
+    {
+      "char_idx": 55,
+      "line": 2,
+      "pos_in_line": 23,
+      "bbox": {
+        "x": 698,
+        "y": 27,
+        "w": 74,
+        "h": 18
+      },
+      "glyph_id": "image (26)",
+      "confidence": 0.9216,
+      "top3_matches": [
+        {
+          "glyph_id": "image (26)",
+          "score": 0.9216
+        },
+        {
+          "glyph_id": "image (163)",
+          "score": 0.9138
+        },
+        {
+          "glyph_id": "image (22)",
+          "score": 0.9123
+        }
+      ]
+    },
+    {
+      "char_idx": 56,
+      "line": 2,
+      "pos_in_line": 24,
+      "bbox": {
+        "x": 785,
+        "y": 32,
+        "w": 23,
+        "h": 13
+      },
+      "glyph_id": "image (71)",
+      "confidence": 0.7297,
+      "top3_matches": [
+        {
+          "glyph_id": "image (71)",
+          "score": 0.7297
+        },
+        {
+          "glyph_id": "image (32)",
+          "score": 0.6699
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6471
+        }
+      ]
+    },
+    {
+      "char_idx": 57,
+      "line": 2,
+      "pos_in_line": 25,
+      "bbox": {
+        "x": 812,
+        "y": 34,
+        "w": 35,
+        "h": 11
+      },
+      "glyph_id": "image (8)",
+      "confidence": 0.7893,
+      "top3_matches": [
+        {
+          "glyph_id": "image (8)",
+          "score": 0.7893
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.7864
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7596
+        }
+      ]
+    },
+    {
+      "char_idx": 58,
+      "line": 2,
+      "pos_in_line": 26,
+      "bbox": {
+        "x": 851,
+        "y": 27,
+        "w": 19,
+        "h": 18
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.6735,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.6735
+        },
+        {
+          "glyph_id": "image (13)",
+          "score": 0.6658
+        },
+        {
+          "glyph_id": "image (111)",
+          "score": 0.6593
+        }
+      ]
+    },
+    {
+      "char_idx": 59,
+      "line": 2,
+      "pos_in_line": 27,
+      "bbox": {
+        "x": 872,
+        "y": 27,
+        "w": 36,
+        "h": 18
+      },
+      "glyph_id": "image (109)",
+      "confidence": 0.9395,
+      "top3_matches": [
+        {
+          "glyph_id": "image (109)",
+          "score": 0.9395
+        },
+        {
+          "glyph_id": "image (128)",
+          "score": 0.9128
+        },
+        {
+          "glyph_id": "image (74)",
+          "score": 0.9121
+        }
+      ]
+    },
+    {
+      "char_idx": 60,
+      "line": 2,
+      "pos_in_line": 28,
+      "bbox": {
+        "x": 911,
+        "y": 27,
+        "w": 41,
+        "h": 18
+      },
+      "glyph_id": "image (131)",
+      "confidence": 0.8264,
+      "top3_matches": [
+        {
+          "glyph_id": "image (131)",
+          "score": 0.8264
+        },
+        {
+          "glyph_id": "image (95)",
+          "score": 0.8104
+        },
+        {
+          "glyph_id": "image (150)",
+          "score": 0.7917
+        }
+      ]
+    },
+    {
+      "char_idx": 61,
+      "line": 2,
+      "pos_in_line": 29,
+      "bbox": {
+        "x": 957,
+        "y": 31,
+        "w": 29,
+        "h": 14
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.6152,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.6152
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.5507
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.5473
+        }
+      ]
+    },
+    {
+      "char_idx": 62,
+      "line": 2,
+      "pos_in_line": 30,
+      "bbox": {
+        "x": 992,
+        "y": 32,
+        "w": 28,
+        "h": 13
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.5934,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.5934
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.5639
+        },
+        {
+          "glyph_id": "image (33)",
+          "score": 0.5478
+        }
+      ]
+    },
+    {
+      "char_idx": 63,
+      "line": 2,
+      "pos_in_line": 31,
+      "bbox": {
+        "x": 1024,
+        "y": 32,
+        "w": 24,
+        "h": 13
+      },
+      "glyph_id": "image (27)",
+      "confidence": 0.7917,
+      "top3_matches": [
+        {
+          "glyph_id": "image (27)",
+          "score": 0.7917
+        },
+        {
+          "glyph_id": "image (2)",
+          "score": 0.786
+        },
+        {
+          "glyph_id": "image (131)",
+          "score": 0.774
+        }
+      ]
+    },
+    {
+      "char_idx": 64,
+      "line": 3,
+      "pos_in_line": 1,
+      "bbox": {
+        "x": 0,
+        "y": 45,
+        "w": 7,
+        "h": 23
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.4194,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.4194
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.416
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.4066
+        }
+      ]
+    },
+    {
+      "char_idx": 65,
+      "line": 3,
+      "pos_in_line": 2,
+      "bbox": {
+        "x": 30,
+        "y": 45,
+        "w": 25,
+        "h": 23
+      },
+      "glyph_id": "image (19)",
+      "confidence": 0.5945,
+      "top3_matches": [
+        {
+          "glyph_id": "image (19)",
+          "score": 0.5945
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.587
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.52
+        }
+      ]
+    },
+    {
+      "char_idx": 66,
+      "line": 3,
+      "pos_in_line": 3,
+      "bbox": {
+        "x": 57,
+        "y": 45,
+        "w": 92,
+        "h": 23
+      },
+      "glyph_id": "image (148)",
+      "confidence": 0.8453,
+      "top3_matches": [
+        {
+          "glyph_id": "image (148)",
+          "score": 0.8453
+        },
+        {
+          "glyph_id": "image (84)",
+          "score": 0.8425
+        },
+        {
+          "glyph_id": "image (108)",
+          "score": 0.8331
+        }
+      ]
+    },
+    {
+      "char_idx": 67,
+      "line": 3,
+      "pos_in_line": 4,
+      "bbox": {
+        "x": 155,
+        "y": 45,
+        "w": 19,
+        "h": 23
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.857,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.857
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.849
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.838
+        }
+      ]
+    },
+    {
+      "char_idx": 68,
+      "line": 3,
+      "pos_in_line": 5,
+      "bbox": {
+        "x": 177,
+        "y": 45,
+        "w": 186,
+        "h": 23
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.7083,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.7083
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.6834
+        },
+        {
+          "glyph_id": "image (86)",
+          "score": 0.6823
+        }
+      ]
+    },
+    {
+      "char_idx": 69,
+      "line": 3,
+      "pos_in_line": 6,
+      "bbox": {
+        "x": 364,
+        "y": 45,
+        "w": 25,
+        "h": 23
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.6539,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.6539
+        },
+        {
+          "glyph_id": "image (17)",
+          "score": 0.6303
+        },
+        {
+          "glyph_id": "image (161)",
+          "score": 0.5909
+        }
+      ]
+    },
+    {
+      "char_idx": 70,
+      "line": 3,
+      "pos_in_line": 7,
+      "bbox": {
+        "x": 390,
+        "y": 45,
+        "w": 65,
+        "h": 23
+      },
+      "glyph_id": "image (137)",
+      "confidence": 0.9079,
+      "top3_matches": [
+        {
+          "glyph_id": "image (137)",
+          "score": 0.9079
+        },
+        {
+          "glyph_id": "image (124)",
+          "score": 0.889
+        },
+        {
+          "glyph_id": "image (50)",
+          "score": 0.8713
+        }
+      ]
+    },
+    {
+      "char_idx": 71,
+      "line": 3,
+      "pos_in_line": 8,
+      "bbox": {
+        "x": 456,
+        "y": 45,
+        "w": 20,
+        "h": 22
+      },
+      "glyph_id": "image (2)",
+      "confidence": 0.8622,
+      "top3_matches": [
+        {
+          "glyph_id": "image (2)",
+          "score": 0.8622
+        },
+        {
+          "glyph_id": "image (129)",
+          "score": 0.8572
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.8519
+        }
+      ]
+    },
+    {
+      "char_idx": 72,
+      "line": 3,
+      "pos_in_line": 9,
+      "bbox": {
+        "x": 479,
+        "y": 45,
+        "w": 31,
+        "h": 22
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.6455,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.6455
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6301
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.5659
+        }
+      ]
+    },
+    {
+      "char_idx": 73,
+      "line": 3,
+      "pos_in_line": 10,
+      "bbox": {
+        "x": 514,
+        "y": 45,
+        "w": 24,
+        "h": 21
+      },
+      "glyph_id": "image (71)",
+      "confidence": 0.7826,
+      "top3_matches": [
+        {
+          "glyph_id": "image (71)",
+          "score": 0.7826
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.7499
+        },
+        {
+          "glyph_id": "image (13)",
+          "score": 0.6534
+        }
+      ]
+    },
+    {
+      "char_idx": 74,
+      "line": 3,
+      "pos_in_line": 11,
+      "bbox": {
+        "x": 542,
+        "y": 45,
+        "w": 35,
+        "h": 22
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.8619,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.8619
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.8472
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8465
+        }
+      ]
+    },
+    {
+      "char_idx": 75,
+      "line": 3,
+      "pos_in_line": 12,
+      "bbox": {
+        "x": 578,
+        "y": 45,
+        "w": 82,
+        "h": 23
+      },
+      "glyph_id": "image (157)",
+      "confidence": 0.9576,
+      "top3_matches": [
+        {
+          "glyph_id": "image (157)",
+          "score": 0.9576
+        },
+        {
+          "glyph_id": "image (86)",
+          "score": 0.9269
+        },
+        {
+          "glyph_id": "image (145)",
+          "score": 0.9169
+        }
+      ]
+    },
+    {
+      "char_idx": 76,
+      "line": 3,
+      "pos_in_line": 13,
+      "bbox": {
+        "x": 665,
+        "y": 45,
+        "w": 41,
+        "h": 23
+      },
+      "glyph_id": "image (116)",
+      "confidence": 0.6483,
+      "top3_matches": [
+        {
+          "glyph_id": "image (116)",
+          "score": 0.6483
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.6317
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6249
+        }
+      ]
+    },
+    {
+      "char_idx": 77,
+      "line": 3,
+      "pos_in_line": 14,
+      "bbox": {
+        "x": 710,
+        "y": 50,
+        "w": 22,
+        "h": 15
+      },
+      "glyph_id": "image (71)",
+      "confidence": 0.6889,
+      "top3_matches": [
+        {
+          "glyph_id": "image (71)",
+          "score": 0.6889
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6761
+        },
+        {
+          "glyph_id": "image (17)",
+          "score": 0.6563
+        }
+      ]
+    },
+    {
+      "char_idx": 78,
+      "line": 3,
+      "pos_in_line": 15,
+      "bbox": {
+        "x": 734,
+        "y": 45,
+        "w": 62,
+        "h": 23
+      },
+      "glyph_id": "image (160)",
+      "confidence": 0.8966,
+      "top3_matches": [
+        {
+          "glyph_id": "image (160)",
+          "score": 0.8966
+        },
+        {
+          "glyph_id": "image (85)",
+          "score": 0.893
+        },
+        {
+          "glyph_id": "image (92)",
+          "score": 0.891
+        }
+      ]
+    },
+    {
+      "char_idx": 79,
+      "line": 3,
+      "pos_in_line": 16,
+      "bbox": {
+        "x": 797,
+        "y": 45,
+        "w": 37,
+        "h": 23
+      },
+      "glyph_id": "image (38)",
+      "confidence": 0.85,
+      "top3_matches": [
+        {
+          "glyph_id": "image (38)",
+          "score": 0.85
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.8398
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.4498
+        }
+      ]
+    },
+    {
+      "char_idx": 80,
+      "line": 3,
+      "pos_in_line": 17,
+      "bbox": {
+        "x": 836,
+        "y": 51,
+        "w": 34,
+        "h": 17
+      },
+      "glyph_id": "image (158)",
+      "confidence": 0.8661,
+      "top3_matches": [
+        {
+          "glyph_id": "image (158)",
+          "score": 0.8661
+        },
+        {
+          "glyph_id": "image (95)",
+          "score": 0.8409
+        },
+        {
+          "glyph_id": "image (131)",
+          "score": 0.8399
+        }
+      ]
+    },
+    {
+      "char_idx": 81,
+      "line": 3,
+      "pos_in_line": 18,
+      "bbox": {
+        "x": 872,
+        "y": 45,
+        "w": 35,
+        "h": 22
+      },
+      "glyph_id": "image (131)",
+      "confidence": 0.8919,
+      "top3_matches": [
+        {
+          "glyph_id": "image (131)",
+          "score": 0.8919
+        },
+        {
+          "glyph_id": "image (2)",
+          "score": 0.885
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.877
+        }
+      ]
+    },
+    {
+      "char_idx": 82,
+      "line": 3,
+      "pos_in_line": 19,
+      "bbox": {
+        "x": 909,
+        "y": 52,
+        "w": 16,
+        "h": 16
+      },
+      "glyph_id": "image (68)",
+      "confidence": 0.9238,
+      "top3_matches": [
+        {
+          "glyph_id": "image (68)",
+          "score": 0.9238
+        },
+        {
+          "glyph_id": "image (81)",
+          "score": 0.902
+        },
+        {
+          "glyph_id": "image (44)",
+          "score": 0.8983
+        }
+      ]
+    },
+    {
+      "char_idx": 83,
+      "line": 3,
+      "pos_in_line": 20,
+      "bbox": {
+        "x": 928,
+        "y": 45,
+        "w": 23,
+        "h": 23
+      },
+      "glyph_id": "image (135)",
+      "confidence": 0.8842,
+      "top3_matches": [
+        {
+          "glyph_id": "image (135)",
+          "score": 0.8842
+        },
+        {
+          "glyph_id": "image (73)",
+          "score": 0.8831
+        },
+        {
+          "glyph_id": "image (5)",
+          "score": 0.8776
+        }
+      ]
+    },
+    {
+      "char_idx": 84,
+      "line": 3,
+      "pos_in_line": 21,
+      "bbox": {
+        "x": 955,
+        "y": 50,
+        "w": 36,
+        "h": 18
+      },
+      "glyph_id": "image (2)",
+      "confidence": 0.8891,
+      "top3_matches": [
+        {
+          "glyph_id": "image (2)",
+          "score": 0.8891
+        },
+        {
+          "glyph_id": "image (131)",
+          "score": 0.8816
+        },
+        {
+          "glyph_id": "image (158)",
+          "score": 0.8802
+        }
+      ]
+    },
+    {
+      "char_idx": 85,
+      "line": 3,
+      "pos_in_line": 22,
+      "bbox": {
+        "x": 993,
+        "y": 45,
+        "w": 37,
+        "h": 23
+      },
+      "glyph_id": "image (27)",
+      "confidence": 0.8666,
+      "top3_matches": [
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8666
+        },
+        {
+          "glyph_id": "image (131)",
+          "score": 0.8508
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.8452
+        }
+      ]
+    },
+    {
+      "char_idx": 86,
+      "line": 3,
+      "pos_in_line": 23,
+      "bbox": {
+        "x": 1033,
+        "y": 45,
+        "w": 15,
+        "h": 23
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.8719,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8719
+        },
+        {
+          "glyph_id": "image (101)",
+          "score": 0.8708
+        },
+        {
+          "glyph_id": "image (18)",
+          "score": 0.8515
+        }
+      ]
+    },
+    {
+      "char_idx": 87,
+      "line": 4,
+      "pos_in_line": 1,
+      "bbox": {
+        "x": 0,
+        "y": 68,
+        "w": 59,
+        "h": 25
+      },
+      "glyph_id": "image (145)",
+      "confidence": 0.9239,
+      "top3_matches": [
+        {
+          "glyph_id": "image (145)",
+          "score": 0.9239
+        },
+        {
+          "glyph_id": "image (85)",
+          "score": 0.9164
+        },
+        {
+          "glyph_id": "image (97)",
+          "score": 0.888
+        }
+      ]
+    },
+    {
+      "char_idx": 88,
+      "line": 4,
+      "pos_in_line": 2,
+      "bbox": {
+        "x": 59,
+        "y": 76,
+        "w": 28,
+        "h": 17
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.7394,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.7394
+        },
+        {
+          "glyph_id": "image (71)",
+          "score": 0.6823
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6373
+        }
+      ]
+    },
+    {
+      "char_idx": 89,
+      "line": 4,
+      "pos_in_line": 3,
+      "bbox": {
+        "x": 90,
+        "y": 78,
+        "w": 23,
+        "h": 15
+      },
+      "glyph_id": "image (23)",
+      "confidence": 0.8732,
+      "top3_matches": [
+        {
+          "glyph_id": "image (23)",
+          "score": 0.8732
+        },
+        {
+          "glyph_id": "image (98)",
+          "score": 0.8667
+        },
+        {
+          "glyph_id": "image (69)",
+          "score": 0.8574
+        }
+      ]
+    },
+    {
+      "char_idx": 90,
+      "line": 4,
+      "pos_in_line": 4,
+      "bbox": {
+        "x": 117,
+        "y": 68,
+        "w": 38,
+        "h": 25
+      },
+      "glyph_id": "image (111)",
+      "confidence": 0.82,
+      "top3_matches": [
+        {
+          "glyph_id": "image (111)",
+          "score": 0.82
+        },
+        {
+          "glyph_id": "image (6)",
+          "score": 0.7781
+        },
+        {
+          "glyph_id": "image (101)",
+          "score": 0.7703
+        }
+      ]
+    },
+    {
+      "char_idx": 91,
+      "line": 4,
+      "pos_in_line": 5,
+      "bbox": {
+        "x": 157,
+        "y": 68,
+        "w": 18,
+        "h": 25
+      },
+      "glyph_id": "image (19)",
+      "confidence": 0.9928,
+      "top3_matches": [
+        {
+          "glyph_id": "image (19)",
+          "score": 0.9928
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.9727
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.4832
+        }
+      ]
+    },
+    {
+      "char_idx": 92,
+      "line": 4,
+      "pos_in_line": 6,
+      "bbox": {
+        "x": 178,
+        "y": 68,
+        "w": 26,
+        "h": 25
+      },
+      "glyph_id": "image (21)",
+      "confidence": 0.9115,
+      "top3_matches": [
+        {
+          "glyph_id": "image (21)",
+          "score": 0.9115
+        },
+        {
+          "glyph_id": "image (108)",
+          "score": 0.9056
+        },
+        {
+          "glyph_id": "image (128)",
+          "score": 0.901
+        }
+      ]
+    },
+    {
+      "char_idx": 93,
+      "line": 4,
+      "pos_in_line": 7,
+      "bbox": {
+        "x": 206,
+        "y": 68,
+        "w": 75,
+        "h": 25
+      },
+      "glyph_id": "image (54)",
+      "confidence": 0.8868,
+      "top3_matches": [
+        {
+          "glyph_id": "image (54)",
+          "score": 0.8868
+        }
+      ]
+    },
+    {
+      "char_idx": 94,
+      "line": 4,
+      "pos_in_line": 8,
+      "bbox": {
+        "x": 285,
+        "y": 68,
+        "w": 49,
+        "h": 25
+      },
+      "glyph_id": "image (8)",
+      "confidence": 0.8803,
+      "top3_matches": [
+        {
+          "glyph_id": "image (8)",
+          "score": 0.8803
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.76
+        },
+        {
+          "glyph_id": "image (6)",
+          "score": 0.7596
+        }
+      ]
+    },
+    {
+      "char_idx": 95,
+      "line": 4,
+      "pos_in_line": 9,
+      "bbox": {
+        "x": 339,
+        "y": 68,
+        "w": 97,
+        "h": 25
+      },
+      "glyph_id": "image (41)",
+      "confidence": 0.9154,
+      "top3_matches": [
+        {
+          "glyph_id": "image (41)",
+          "score": 0.9154
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.9138
+        },
+        {
+          "glyph_id": "image (85)",
+          "score": 0.8944
+        }
+      ]
+    },
+    {
+      "char_idx": 96,
+      "line": 4,
+      "pos_in_line": 10,
+      "bbox": {
+        "x": 441,
+        "y": 75,
+        "w": 23,
+        "h": 14
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.7005,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.7005
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.6647
+        },
+        {
+          "glyph_id": "image (32)",
+          "score": 0.6437
+        }
+      ]
+    },
+    {
+      "char_idx": 97,
+      "line": 4,
+      "pos_in_line": 11,
+      "bbox": {
+        "x": 467,
+        "y": 74,
+        "w": 39,
+        "h": 19
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.4194,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.4194
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.416
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.4066
+        }
+      ]
+    },
+    {
+      "char_idx": 98,
+      "line": 4,
+      "pos_in_line": 12,
+      "bbox": {
+        "x": 510,
+        "y": 76,
+        "w": 53,
+        "h": 16
+      },
+      "glyph_id": "image (96)",
+      "confidence": 0.9213,
+      "top3_matches": [
+        {
+          "glyph_id": "image (96)",
+          "score": 0.9213
+        },
+        {
+          "glyph_id": "image (126)",
+          "score": 0.9111
+        },
+        {
+          "glyph_id": "image (94)",
+          "score": 0.9052
+        }
+      ]
+    },
+    {
+      "char_idx": 99,
+      "line": 4,
+      "pos_in_line": 13,
+      "bbox": {
+        "x": 568,
+        "y": 68,
+        "w": 142,
+        "h": 25
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.8589,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.8589
+        },
+        {
+          "glyph_id": "image (54)",
+          "score": 0.833
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.8273
+        }
+      ]
+    },
+    {
+      "char_idx": 100,
+      "line": 4,
+      "pos_in_line": 14,
+      "bbox": {
+        "x": 714,
+        "y": 73,
+        "w": 11,
+        "h": 20
+      },
+      "glyph_id": "image (71)",
+      "confidence": 0.5783,
+      "top3_matches": [
+        {
+          "glyph_id": "image (71)",
+          "score": 0.5783
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.572
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.5293
+        }
+      ]
+    },
+    {
+      "char_idx": 101,
+      "line": 4,
+      "pos_in_line": 15,
+      "bbox": {
+        "x": 733,
+        "y": 68,
+        "w": 26,
+        "h": 25
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.8015,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8015
+        },
+        {
+          "glyph_id": "image (17)",
+          "score": 0.7411
+        },
+        {
+          "glyph_id": "image (161)",
+          "score": 0.7055
+        }
+      ]
+    },
+    {
+      "char_idx": 102,
+      "line": 4,
+      "pos_in_line": 16,
+      "bbox": {
+        "x": 763,
+        "y": 73,
+        "w": 8,
+        "h": 20
+      },
+      "glyph_id": "image (94)",
+      "confidence": 0.745,
+      "top3_matches": [
+        {
+          "glyph_id": "image (94)",
+          "score": 0.745
+        },
+        {
+          "glyph_id": "image (96)",
+          "score": 0.7228
+        },
+        {
+          "glyph_id": "image (122)",
+          "score": 0.7176
+        }
+      ]
+    },
+    {
+      "char_idx": 103,
+      "line": 4,
+      "pos_in_line": 17,
+      "bbox": {
+        "x": 774,
+        "y": 78,
+        "w": 24,
+        "h": 15
+      },
+      "glyph_id": "image (109)",
+      "confidence": 0.907,
+      "top3_matches": [
+        {
+          "glyph_id": "image (109)",
+          "score": 0.907
+        },
+        {
+          "glyph_id": "image (103)",
+          "score": 0.9022
+        },
+        {
+          "glyph_id": "image (120)",
+          "score": 0.8992
+        }
+      ]
+    },
+    {
+      "char_idx": 104,
+      "line": 4,
+      "pos_in_line": 18,
+      "bbox": {
+        "x": 798,
+        "y": 79,
+        "w": 16,
+        "h": 12
+      },
+      "glyph_id": "image (88)",
+      "confidence": 0.8925,
+      "top3_matches": [
+        {
+          "glyph_id": "image (88)",
+          "score": 0.8925
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.8719
+        },
+        {
+          "glyph_id": "image (122)",
+          "score": 0.8706
+        }
+      ]
+    },
+    {
+      "char_idx": 105,
+      "line": 4,
+      "pos_in_line": 19,
+      "bbox": {
+        "x": 816,
+        "y": 79,
+        "w": 16,
+        "h": 13
+      },
+      "glyph_id": "image (100)",
+      "confidence": 0.9158,
+      "top3_matches": [
+        {
+          "glyph_id": "image (100)",
+          "score": 0.9158
+        },
+        {
+          "glyph_id": "image (105)",
+          "score": 0.9157
+        },
+        {
+          "glyph_id": "image (110)",
+          "score": 0.905
+        }
+      ]
+    },
+    {
+      "char_idx": 106,
+      "line": 4,
+      "pos_in_line": 20,
+      "bbox": {
+        "x": 835,
+        "y": 68,
+        "w": 44,
+        "h": 25
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.8279,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.8279
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8038
+        },
+        {
+          "glyph_id": "image (111)",
+          "score": 0.8028
+        }
+      ]
+    },
+    {
+      "char_idx": 107,
+      "line": 4,
+      "pos_in_line": 21,
+      "bbox": {
+        "x": 883,
+        "y": 77,
+        "w": 20,
+        "h": 16
+      },
+      "glyph_id": "image (15)",
+      "confidence": 0.9382,
+      "top3_matches": [
+        {
+          "glyph_id": "image (15)",
+          "score": 0.9382
+        },
+        {
+          "glyph_id": "image (159)",
+          "score": 0.9256
+        },
+        {
+          "glyph_id": "image (73)",
+          "score": 0.911
+        }
+      ]
+    },
+    {
+      "char_idx": 108,
+      "line": 4,
+      "pos_in_line": 22,
+      "bbox": {
+        "x": 908,
+        "y": 68,
+        "w": 15,
+        "h": 25
+      },
+      "glyph_id": "image (111)",
+      "confidence": 0.866,
+      "top3_matches": [
+        {
+          "glyph_id": "image (111)",
+          "score": 0.866
+        },
+        {
+          "glyph_id": "image (2)",
+          "score": 0.8491
+        },
+        {
+          "glyph_id": "image (6)",
+          "score": 0.8461
+        }
+      ]
+    },
+    {
+      "char_idx": 109,
+      "line": 4,
+      "pos_in_line": 23,
+      "bbox": {
+        "x": 925,
+        "y": 68,
+        "w": 42,
+        "h": 25
+      },
+      "glyph_id": "image (69)",
+      "confidence": 0.8325,
+      "top3_matches": [
+        {
+          "glyph_id": "image (69)",
+          "score": 0.8325
+        },
+        {
+          "glyph_id": "image (2)",
+          "score": 0.8281
+        },
+        {
+          "glyph_id": "image (150)",
+          "score": 0.825
+        }
+      ]
+    },
+    {
+      "char_idx": 110,
+      "line": 4,
+      "pos_in_line": 24,
+      "bbox": {
+        "x": 968,
+        "y": 68,
+        "w": 28,
+        "h": 25
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.8744,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8744
+        },
+        {
+          "glyph_id": "image (151)",
+          "score": 0.8299
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8018
+        }
+      ]
+    },
+    {
+      "char_idx": 111,
+      "line": 4,
+      "pos_in_line": 25,
+      "bbox": {
+        "x": 998,
+        "y": 78,
+        "w": 25,
+        "h": 15
+      },
+      "glyph_id": "image (38)",
+      "confidence": 0.7418,
+      "top3_matches": [
+        {
+          "glyph_id": "image (38)",
+          "score": 0.7418
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.7317
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5243
+        }
+      ]
+    },
+    {
+      "char_idx": 112,
+      "line": 4,
+      "pos_in_line": 26,
+      "bbox": {
+        "x": 1024,
+        "y": 68,
+        "w": 23,
+        "h": 22
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.8124,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8124
+        },
+        {
+          "glyph_id": "image (134)",
+          "score": 0.7738
+        },
+        {
+          "glyph_id": "image (111)",
+          "score": 0.693
+        }
+      ]
+    },
+    {
+      "char_idx": 113,
+      "line": 5,
+      "pos_in_line": 1,
+      "bbox": {
+        "x": 26,
+        "y": 93,
+        "w": 63,
+        "h": 23
+      },
+      "glyph_id": "image (79)",
+      "confidence": 0.881,
+      "top3_matches": [
+        {
+          "glyph_id": "image (79)",
+          "score": 0.881
+        },
+        {
+          "glyph_id": "image (55)",
+          "score": 0.8766
+        },
+        {
+          "glyph_id": "image (152)",
+          "score": 0.875
+        }
+      ]
+    },
+    {
+      "char_idx": 114,
+      "line": 5,
+      "pos_in_line": 2,
+      "bbox": {
+        "x": 91,
+        "y": 93,
+        "w": 42,
+        "h": 23
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.8049,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.8049
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.7989
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.7512
+        }
+      ]
+    },
+    {
+      "char_idx": 115,
+      "line": 5,
+      "pos_in_line": 3,
+      "bbox": {
+        "x": 136,
+        "y": 93,
+        "w": 44,
+        "h": 23
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.7,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7
+        },
+        {
+          "glyph_id": "image (32)",
+          "score": 0.6291
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.6113
+        }
+      ]
+    },
+    {
+      "char_idx": 116,
+      "line": 5,
+      "pos_in_line": 4,
+      "bbox": {
+        "x": 182,
+        "y": 93,
+        "w": 84,
+        "h": 23
+      },
+      "glyph_id": "image (41)",
+      "confidence": 0.8956,
+      "top3_matches": [
+        {
+          "glyph_id": "image (41)",
+          "score": 0.8956
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.8729
+        },
+        {
+          "glyph_id": "image (85)",
+          "score": 0.8681
+        }
+      ]
+    },
+    {
+      "char_idx": 117,
+      "line": 5,
+      "pos_in_line": 5,
+      "bbox": {
+        "x": 267,
+        "y": 102,
+        "w": 19,
+        "h": 14
+      },
+      "glyph_id": "image (71)",
+      "confidence": 0.8311,
+      "top3_matches": [
+        {
+          "glyph_id": "image (71)",
+          "score": 0.8311
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.772
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.758
+        }
+      ]
+    },
+    {
+      "char_idx": 118,
+      "line": 5,
+      "pos_in_line": 6,
+      "bbox": {
+        "x": 290,
+        "y": 93,
+        "w": 38,
+        "h": 23
+      },
+      "glyph_id": "image (117)",
+      "confidence": 0.9051,
+      "top3_matches": [
+        {
+          "glyph_id": "image (117)",
+          "score": 0.9051
+        },
+        {
+          "glyph_id": "image (2)",
+          "score": 0.8855
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.8779
+        }
+      ]
+    },
+    {
+      "char_idx": 119,
+      "line": 5,
+      "pos_in_line": 7,
+      "bbox": {
+        "x": 332,
+        "y": 93,
+        "w": 23,
+        "h": 23
+      },
+      "glyph_id": "image (19)",
+      "confidence": 0.7638,
+      "top3_matches": [
+        {
+          "glyph_id": "image (19)",
+          "score": 0.7638
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.7551
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5547
+        }
+      ]
+    },
+    {
+      "char_idx": 120,
+      "line": 5,
+      "pos_in_line": 8,
+      "bbox": {
+        "x": 358,
+        "y": 101,
+        "w": 26,
+        "h": 15
+      },
+      "glyph_id": "image (6)",
+      "confidence": 0.7595,
+      "top3_matches": [
+        {
+          "glyph_id": "image (6)",
+          "score": 0.7595
+        },
+        {
+          "glyph_id": "image (131)",
+          "score": 0.7274
+        },
+        {
+          "glyph_id": "image (12)",
+          "score": 0.727
+        }
+      ]
+    },
+    {
+      "char_idx": 121,
+      "line": 5,
+      "pos_in_line": 9,
+      "bbox": {
+        "x": 385,
+        "y": 94,
+        "w": 27,
+        "h": 22
+      },
+      "glyph_id": "image (82)",
+      "confidence": 0.8589,
+      "top3_matches": [
+        {
+          "glyph_id": "image (82)",
+          "score": 0.8589
+        },
+        {
+          "glyph_id": "image (37)",
+          "score": 0.8533
+        },
+        {
+          "glyph_id": "image (57)",
+          "score": 0.8465
+        }
+      ]
+    },
+    {
+      "char_idx": 122,
+      "line": 5,
+      "pos_in_line": 10,
+      "bbox": {
+        "x": 417,
+        "y": 93,
+        "w": 26,
+        "h": 23
+      },
+      "glyph_id": "image (27)",
+      "confidence": 0.8178,
+      "top3_matches": [
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8178
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.784
+        },
+        {
+          "glyph_id": "image (151)",
+          "score": 0.7825
+        }
+      ]
+    },
+    {
+      "char_idx": 123,
+      "line": 5,
+      "pos_in_line": 11,
+      "bbox": {
+        "x": 448,
+        "y": 99,
+        "w": 59,
+        "h": 16
+      },
+      "glyph_id": "image (104)",
+      "confidence": 0.92,
+      "top3_matches": [
+        {
+          "glyph_id": "image (104)",
+          "score": 0.92
+        },
+        {
+          "glyph_id": "image (99)",
+          "score": 0.9179
+        },
+        {
+          "glyph_id": "image (144)",
+          "score": 0.9153
+        }
+      ]
+    },
+    {
+      "char_idx": 124,
+      "line": 5,
+      "pos_in_line": 12,
+      "bbox": {
+        "x": 508,
+        "y": 100,
+        "w": 41,
+        "h": 14
+      },
+      "glyph_id": "image (77)",
+      "confidence": 0.9083,
+      "top3_matches": [
+        {
+          "glyph_id": "image (77)",
+          "score": 0.9083
+        },
+        {
+          "glyph_id": "image (16)",
+          "score": 0.8972
+        },
+        {
+          "glyph_id": "image (113)",
+          "score": 0.8832
+        }
+      ]
+    },
+    {
+      "char_idx": 125,
+      "line": 5,
+      "pos_in_line": 13,
+      "bbox": {
+        "x": 553,
+        "y": 100,
+        "w": 34,
+        "h": 16
+      },
+      "glyph_id": "image (3)",
+      "confidence": 0.8623,
+      "top3_matches": [
+        {
+          "glyph_id": "image (3)",
+          "score": 0.8623
+        },
+        {
+          "glyph_id": "image (31)",
+          "score": 0.8516
+        },
+        {
+          "glyph_id": "image (11)",
+          "score": 0.8433
+        }
+      ]
+    },
+    {
+      "char_idx": 126,
+      "line": 5,
+      "pos_in_line": 14,
+      "bbox": {
+        "x": 591,
+        "y": 97,
+        "w": 8,
+        "h": 19
+      },
+      "glyph_id": "image (71)",
+      "confidence": 0.6306,
+      "top3_matches": [
+        {
+          "glyph_id": "image (71)",
+          "score": 0.6306
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5948
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.5725
+        }
+      ]
+    },
+    {
+      "char_idx": 127,
+      "line": 5,
+      "pos_in_line": 15,
+      "bbox": {
+        "x": 601,
+        "y": 97,
+        "w": 39,
+        "h": 19
+      },
+      "glyph_id": "image (23)",
+      "confidence": 0.879,
+      "top3_matches": [
+        {
+          "glyph_id": "image (23)",
+          "score": 0.879
+        },
+        {
+          "glyph_id": "image (69)",
+          "score": 0.8749
+        },
+        {
+          "glyph_id": "image (2)",
+          "score": 0.8741
+        }
+      ]
+    },
+    {
+      "char_idx": 128,
+      "line": 5,
+      "pos_in_line": 16,
+      "bbox": {
+        "x": 646,
+        "y": 93,
+        "w": 51,
+        "h": 23
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.8408,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8408
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.838
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.8275
+        }
+      ]
+    },
+    {
+      "char_idx": 129,
+      "line": 5,
+      "pos_in_line": 17,
+      "bbox": {
+        "x": 703,
+        "y": 93,
+        "w": 28,
+        "h": 23
+      },
+      "glyph_id": "image (123)",
+      "confidence": 0.7078,
+      "top3_matches": [
+        {
+          "glyph_id": "image (123)",
+          "score": 0.7078
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.6878
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.6033
+        }
+      ]
+    },
+    {
+      "char_idx": 130,
+      "line": 5,
+      "pos_in_line": 18,
+      "bbox": {
+        "x": 741,
+        "y": 101,
+        "w": 16,
+        "h": 14
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.4194,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.4194
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.416
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.4066
+        }
+      ]
+    },
+    {
+      "char_idx": 131,
+      "line": 5,
+      "pos_in_line": 19,
+      "bbox": {
+        "x": 760,
+        "y": 93,
+        "w": 64,
+        "h": 23
+      },
+      "glyph_id": "image (60)",
+      "confidence": 0.8157,
+      "top3_matches": [
+        {
+          "glyph_id": "image (60)",
+          "score": 0.8157
+        },
+        {
+          "glyph_id": "image (164)",
+          "score": 0.8128
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8072
+        }
+      ]
+    },
+    {
+      "char_idx": 132,
+      "line": 5,
+      "pos_in_line": 20,
+      "bbox": {
+        "x": 828,
+        "y": 93,
+        "w": 27,
+        "h": 23
+      },
+      "glyph_id": "image (116)",
+      "confidence": 0.7063,
+      "top3_matches": [
+        {
+          "glyph_id": "image (116)",
+          "score": 0.7063
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7014
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.6958
+        }
+      ]
+    },
+    {
+      "char_idx": 133,
+      "line": 5,
+      "pos_in_line": 21,
+      "bbox": {
+        "x": 859,
+        "y": 93,
+        "w": 44,
+        "h": 23
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.7492,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.7492
+        },
+        {
+          "glyph_id": "image (71)",
+          "score": 0.6773
+        },
+        {
+          "glyph_id": "image (161)",
+          "score": 0.6449
+        }
+      ]
+    },
+    {
+      "char_idx": 134,
+      "line": 5,
+      "pos_in_line": 22,
+      "bbox": {
+        "x": 906,
+        "y": 93,
+        "w": 63,
+        "h": 23
+      },
+      "glyph_id": "image (137)",
+      "confidence": 0.9436,
+      "top3_matches": [
+        {
+          "glyph_id": "image (137)",
+          "score": 0.9436
+        },
+        {
+          "glyph_id": "image (124)",
+          "score": 0.9148
+        },
+        {
+          "glyph_id": "image (22)",
+          "score": 0.9096
+        }
+      ]
+    },
+    {
+      "char_idx": 135,
+      "line": 5,
+      "pos_in_line": 23,
+      "bbox": {
+        "x": 975,
+        "y": 98,
+        "w": 72,
+        "h": 18
+      },
+      "glyph_id": "image (85)",
+      "confidence": 0.9153,
+      "top3_matches": [
+        {
+          "glyph_id": "image (85)",
+          "score": 0.9153
+        },
+        {
+          "glyph_id": "image (43)",
+          "score": 0.9127
+        },
+        {
+          "glyph_id": "image (160)",
+          "score": 0.9087
+        }
+      ]
+    },
+    {
+      "char_idx": 136,
+      "line": 6,
+      "pos_in_line": 1,
+      "bbox": {
+        "x": 0,
+        "y": 116,
+        "w": 98,
+        "h": 28
+      },
+      "glyph_id": "image (54)",
+      "confidence": 0.9103,
+      "top3_matches": [
+        {
+          "glyph_id": "image (54)",
+          "score": 0.9103
+        }
+      ]
+    },
+    {
+      "char_idx": 137,
+      "line": 6,
+      "pos_in_line": 2,
+      "bbox": {
+        "x": 99,
+        "y": 116,
+        "w": 103,
+        "h": 28
+      },
+      "glyph_id": "image (41)",
+      "confidence": 0.8743,
+      "top3_matches": [
+        {
+          "glyph_id": "image (41)",
+          "score": 0.8743
+        },
+        {
+          "glyph_id": "image (43)",
+          "score": 0.8629
+        },
+        {
+          "glyph_id": "image (85)",
+          "score": 0.8574
+        }
+      ]
+    },
+    {
+      "char_idx": 138,
+      "line": 6,
+      "pos_in_line": 3,
+      "bbox": {
+        "x": 204,
+        "y": 116,
+        "w": 15,
+        "h": 25
+      },
+      "glyph_id": "image (18)",
+      "confidence": 0.8731,
+      "top3_matches": [
+        {
+          "glyph_id": "image (18)",
+          "score": 0.8731
+        },
+        {
+          "glyph_id": "image (101)",
+          "score": 0.8714
+        },
+        {
+          "glyph_id": "image (59)",
+          "score": 0.8686
+        }
+      ]
+    },
+    {
+      "char_idx": 139,
+      "line": 6,
+      "pos_in_line": 4,
+      "bbox": {
+        "x": 221,
+        "y": 116,
+        "w": 29,
+        "h": 26
+      },
+      "glyph_id": "image (14)",
+      "confidence": 0.7149,
+      "top3_matches": [
+        {
+          "glyph_id": "image (14)",
+          "score": 0.7149
+        },
+        {
+          "glyph_id": "image (17)",
+          "score": 0.7062
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.701
+        }
+      ]
+    },
+    {
+      "char_idx": 140,
+      "line": 6,
+      "pos_in_line": 5,
+      "bbox": {
+        "x": 252,
+        "y": 116,
+        "w": 21,
+        "h": 28
+      },
+      "glyph_id": "image (95)",
+      "confidence": 0.8274,
+      "top3_matches": [
+        {
+          "glyph_id": "image (95)",
+          "score": 0.8274
+        },
+        {
+          "glyph_id": "image (131)",
+          "score": 0.8262
+        },
+        {
+          "glyph_id": "image (150)",
+          "score": 0.8012
+        }
+      ]
+    },
+    {
+      "char_idx": 141,
+      "line": 6,
+      "pos_in_line": 6,
+      "bbox": {
+        "x": 275,
+        "y": 116,
+        "w": 35,
+        "h": 24
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.6981,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.6981
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.6682
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.6669
+        }
+      ]
+    },
+    {
+      "char_idx": 142,
+      "line": 6,
+      "pos_in_line": 7,
+      "bbox": {
+        "x": 313,
+        "y": 118,
+        "w": 20,
+        "h": 20
+      },
+      "glyph_id": "image (8)",
+      "confidence": 0.7843,
+      "top3_matches": [
+        {
+          "glyph_id": "image (8)",
+          "score": 0.7843
+        },
+        {
+          "glyph_id": "image (13)",
+          "score": 0.7706
+        },
+        {
+          "glyph_id": "image (111)",
+          "score": 0.7588
+        }
+      ]
+    },
+    {
+      "char_idx": 143,
+      "line": 6,
+      "pos_in_line": 8,
+      "bbox": {
+        "x": 336,
+        "y": 126,
+        "w": 32,
+        "h": 12
+      },
+      "glyph_id": "image (153)",
+      "confidence": 0.9442,
+      "top3_matches": [
+        {
+          "glyph_id": "image (153)",
+          "score": 0.9442
+        },
+        {
+          "glyph_id": "image (143)",
+          "score": 0.9323
+        },
+        {
+          "glyph_id": "image (137)",
+          "score": 0.9307
+        }
+      ]
+    },
+    {
+      "char_idx": 144,
+      "line": 6,
+      "pos_in_line": 9,
+      "bbox": {
+        "x": 372,
+        "y": 116,
+        "w": 92,
+        "h": 28
+      },
+      "glyph_id": "image (157)",
+      "confidence": 0.9158,
+      "top3_matches": [
+        {
+          "glyph_id": "image (157)",
+          "score": 0.9158
+        },
+        {
+          "glyph_id": "image (41)",
+          "score": 0.9101
+        },
+        {
+          "glyph_id": "image (20)",
+          "score": 0.9066
+        }
+      ]
+    },
+    {
+      "char_idx": 145,
+      "line": 6,
+      "pos_in_line": 10,
+      "bbox": {
+        "x": 467,
+        "y": 125,
+        "w": 25,
+        "h": 17
+      },
+      "glyph_id": "image (38)",
+      "confidence": 0.4451,
+      "top3_matches": [
+        {
+          "glyph_id": "image (38)",
+          "score": 0.4451
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.4313
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.4249
+        }
+      ]
+    },
+    {
+      "char_idx": 146,
+      "line": 6,
+      "pos_in_line": 11,
+      "bbox": {
+        "x": 495,
+        "y": 124,
+        "w": 40,
+        "h": 18
+      },
+      "glyph_id": "image (110)",
+      "confidence": 0.8781,
+      "top3_matches": [
+        {
+          "glyph_id": "image (110)",
+          "score": 0.8781
+        },
+        {
+          "glyph_id": "image (61)",
+          "score": 0.8743
+        },
+        {
+          "glyph_id": "image (57)",
+          "score": 0.8735
+        }
+      ]
+    },
+    {
+      "char_idx": 147,
+      "line": 6,
+      "pos_in_line": 12,
+      "bbox": {
+        "x": 540,
+        "y": 116,
+        "w": 49,
+        "h": 26
+      },
+      "glyph_id": "image (97)",
+      "confidence": 0.9497,
+      "top3_matches": [
+        {
+          "glyph_id": "image (97)",
+          "score": 0.9497
+        },
+        {
+          "glyph_id": "image (85)",
+          "score": 0.9476
+        },
+        {
+          "glyph_id": "image (160)",
+          "score": 0.9177
+        }
+      ]
+    },
+    {
+      "char_idx": 148,
+      "line": 6,
+      "pos_in_line": 13,
+      "bbox": {
+        "x": 591,
+        "y": 116,
+        "w": 57,
+        "h": 27
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.6937,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.6937
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.6466
+        },
+        {
+          "glyph_id": "image (111)",
+          "score": 0.6309
+        }
+      ]
+    },
+    {
+      "char_idx": 149,
+      "line": 6,
+      "pos_in_line": 14,
+      "bbox": {
+        "x": 651,
+        "y": 116,
+        "w": 29,
+        "h": 22
+      },
+      "glyph_id": "image (158)",
+      "confidence": 0.8405,
+      "top3_matches": [
+        {
+          "glyph_id": "image (158)",
+          "score": 0.8405
+        },
+        {
+          "glyph_id": "image (34)",
+          "score": 0.8222
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.7975
+        }
+      ]
+    },
+    {
+      "char_idx": 150,
+      "line": 6,
+      "pos_in_line": 15,
+      "bbox": {
+        "x": 682,
+        "y": 116,
+        "w": 17,
+        "h": 24
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.7009,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.7009
+        },
+        {
+          "glyph_id": "image (71)",
+          "score": 0.6861
+        },
+        {
+          "glyph_id": "image (13)",
+          "score": 0.5462
+        }
+      ]
+    },
+    {
+      "char_idx": 151,
+      "line": 6,
+      "pos_in_line": 16,
+      "bbox": {
+        "x": 703,
+        "y": 116,
+        "w": 65,
+        "h": 26
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.6596,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.6596
+        },
+        {
+          "glyph_id": "image (71)",
+          "score": 0.5194
+        },
+        {
+          "glyph_id": "image (33)",
+          "score": 0.5163
+        }
+      ]
+    },
+    {
+      "char_idx": 152,
+      "line": 6,
+      "pos_in_line": 17,
+      "bbox": {
+        "x": 773,
+        "y": 116,
+        "w": 42,
+        "h": 27
+      },
+      "glyph_id": "image (116)",
+      "confidence": 0.7077,
+      "top3_matches": [
+        {
+          "glyph_id": "image (116)",
+          "score": 0.7077
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.6819
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.6815
+        }
+      ]
+    },
+    {
+      "char_idx": 153,
+      "line": 6,
+      "pos_in_line": 18,
+      "bbox": {
+        "x": 818,
+        "y": 125,
+        "w": 23,
+        "h": 15
+      },
+      "glyph_id": "image (85)",
+      "confidence": 0.9612,
+      "top3_matches": [
+        {
+          "glyph_id": "image (85)",
+          "score": 0.9612
+        },
+        {
+          "glyph_id": "image (86)",
+          "score": 0.9522
+        },
+        {
+          "glyph_id": "image (160)",
+          "score": 0.9466
+        }
+      ]
+    },
+    {
+      "char_idx": 154,
+      "line": 6,
+      "pos_in_line": 19,
+      "bbox": {
+        "x": 845,
+        "y": 116,
+        "w": 24,
+        "h": 21
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.5816,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.5816
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5271
+        },
+        {
+          "glyph_id": "image (33)",
+          "score": 0.5019
+        }
+      ]
+    },
+    {
+      "char_idx": 155,
+      "line": 6,
+      "pos_in_line": 20,
+      "bbox": {
+        "x": 871,
+        "y": 116,
+        "w": 43,
+        "h": 28
+      },
+      "glyph_id": "image (106)",
+      "confidence": 0.9246,
+      "top3_matches": [
+        {
+          "glyph_id": "image (106)",
+          "score": 0.9246
+        },
+        {
+          "glyph_id": "image (119)",
+          "score": 0.9221
+        },
+        {
+          "glyph_id": "image (114)",
+          "score": 0.9133
+        }
+      ]
+    },
+    {
+      "char_idx": 156,
+      "line": 6,
+      "pos_in_line": 21,
+      "bbox": {
+        "x": 917,
+        "y": 122,
+        "w": 22,
+        "h": 19
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.5435,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5435
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.3022
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.2943
+        }
+      ]
+    },
+    {
+      "char_idx": 157,
+      "line": 6,
+      "pos_in_line": 22,
+      "bbox": {
+        "x": 943,
+        "y": 116,
+        "w": 26,
+        "h": 26
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.7919,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7919
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.7758
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.712
+        }
+      ]
+    },
+    {
+      "char_idx": 158,
+      "line": 6,
+      "pos_in_line": 23,
+      "bbox": {
+        "x": 973,
+        "y": 124,
+        "w": 28,
+        "h": 20
+      },
+      "glyph_id": "image (108)",
+      "confidence": 0.9231,
+      "top3_matches": [
+        {
+          "glyph_id": "image (108)",
+          "score": 0.9231
+        },
+        {
+          "glyph_id": "image (64)",
+          "score": 0.9163
+        },
+        {
+          "glyph_id": "image (148)",
+          "score": 0.8943
+        }
+      ]
+    },
+    {
+      "char_idx": 159,
+      "line": 6,
+      "pos_in_line": 24,
+      "bbox": {
+        "x": 1006,
+        "y": 124,
+        "w": 17,
+        "h": 16
+      },
+      "glyph_id": "image (38)",
+      "confidence": 0.9838,
+      "top3_matches": [
+        {
+          "glyph_id": "image (38)",
+          "score": 0.9838
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.9695
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.4696
+        }
+      ]
+    },
+    {
+      "char_idx": 160,
+      "line": 6,
+      "pos_in_line": 25,
+      "bbox": {
+        "x": 1025,
+        "y": 116,
+        "w": 23,
+        "h": 23
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.7853,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.7853
+        },
+        {
+          "glyph_id": "image (17)",
+          "score": 0.7507
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7451
+        }
+      ]
+    },
+    {
+      "char_idx": 161,
+      "line": 6,
+      "pos_in_line": 26,
+      "bbox": {
+        "x": 1052,
+        "y": 126,
+        "w": 12,
+        "h": 18
+      },
+      "glyph_id": "image (55)",
+      "confidence": 0.8411,
+      "top3_matches": [
+        {
+          "glyph_id": "image (55)",
+          "score": 0.8411
+        },
+        {
+          "glyph_id": "image (130)",
+          "score": 0.784
+        },
+        {
+          "glyph_id": "image (128)",
+          "score": 0.7778
+        }
+      ]
+    },
+    {
+      "char_idx": 162,
+      "line": 7,
+      "pos_in_line": 1,
+      "bbox": {
+        "x": 32,
+        "y": 144,
+        "w": 60,
+        "h": 21
+      },
+      "glyph_id": "image (95)",
+      "confidence": 0.7121,
+      "top3_matches": [
+        {
+          "glyph_id": "image (95)",
+          "score": 0.7121
+        },
+        {
+          "glyph_id": "image (164)",
+          "score": 0.6898
+        },
+        {
+          "glyph_id": "image (98)",
+          "score": 0.6794
+        }
+      ]
+    },
+    {
+      "char_idx": 163,
+      "line": 7,
+      "pos_in_line": 2,
+      "bbox": {
+        "x": 97,
+        "y": 144,
+        "w": 52,
+        "h": 23
+      },
+      "glyph_id": "image (148)",
+      "confidence": 0.9167,
+      "top3_matches": [
+        {
+          "glyph_id": "image (148)",
+          "score": 0.9167
+        },
+        {
+          "glyph_id": "image (64)",
+          "score": 0.9156
+        },
+        {
+          "glyph_id": "image (40)",
+          "score": 0.9051
+        }
+      ]
+    },
+    {
+      "char_idx": 164,
+      "line": 7,
+      "pos_in_line": 3,
+      "bbox": {
+        "x": 152,
+        "y": 149,
+        "w": 44,
+        "h": 18
+      },
+      "glyph_id": "image (8)",
+      "confidence": 0.8219,
+      "top3_matches": [
+        {
+          "glyph_id": "image (8)",
+          "score": 0.8219
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.8194
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.8068
+        }
+      ]
+    },
+    {
+      "char_idx": 165,
+      "line": 7,
+      "pos_in_line": 4,
+      "bbox": {
+        "x": 201,
+        "y": 144,
+        "w": 44,
+        "h": 23
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.7361,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.7361
+        },
+        {
+          "glyph_id": "image (59)",
+          "score": 0.7253
+        },
+        {
+          "glyph_id": "image (34)",
+          "score": 0.7122
+        }
+      ]
+    },
+    {
+      "char_idx": 166,
+      "line": 7,
+      "pos_in_line": 5,
+      "bbox": {
+        "x": 249,
+        "y": 149,
+        "w": 15,
+        "h": 13
+      },
+      "glyph_id": "image (113)",
+      "confidence": 0.8949,
+      "top3_matches": [
+        {
+          "glyph_id": "image (113)",
+          "score": 0.8949
+        },
+        {
+          "glyph_id": "image (159)",
+          "score": 0.8858
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.8803
+        }
+      ]
+    },
+    {
+      "char_idx": 167,
+      "line": 7,
+      "pos_in_line": 6,
+      "bbox": {
+        "x": 266,
+        "y": 144,
+        "w": 27,
+        "h": 21
+      },
+      "glyph_id": "image (95)",
+      "confidence": 0.7881,
+      "top3_matches": [
+        {
+          "glyph_id": "image (95)",
+          "score": 0.7881
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.7842
+        },
+        {
+          "glyph_id": "image (18)",
+          "score": 0.7793
+        }
+      ]
+    },
+    {
+      "char_idx": 168,
+      "line": 7,
+      "pos_in_line": 7,
+      "bbox": {
+        "x": 299,
+        "y": 147,
+        "w": 27,
+        "h": 18
+      },
+      "glyph_id": "image (71)",
+      "confidence": 0.6508,
+      "top3_matches": [
+        {
+          "glyph_id": "image (71)",
+          "score": 0.6508
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.6027
+        },
+        {
+          "glyph_id": "image (13)",
+          "score": 0.5465
+        }
+      ]
+    },
+    {
+      "char_idx": 169,
+      "line": 7,
+      "pos_in_line": 8,
+      "bbox": {
+        "x": 330,
+        "y": 146,
+        "w": 23,
+        "h": 15
+      },
+      "glyph_id": "image (95)",
+      "confidence": 0.8139,
+      "top3_matches": [
+        {
+          "glyph_id": "image (95)",
+          "score": 0.8139
+        },
+        {
+          "glyph_id": "image (102)",
+          "score": 0.7983
+        },
+        {
+          "glyph_id": "image (131)",
+          "score": 0.7933
+        }
+      ]
+    },
+    {
+      "char_idx": 170,
+      "line": 7,
+      "pos_in_line": 9,
+      "bbox": {
+        "x": 356,
+        "y": 145,
+        "w": 26,
+        "h": 20
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.6219,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.6219
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.5302
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5231
+        }
+      ]
+    },
+    {
+      "char_idx": 171,
+      "line": 7,
+      "pos_in_line": 10,
+      "bbox": {
+        "x": 386,
+        "y": 144,
+        "w": 54,
+        "h": 20
+      },
+      "glyph_id": "image (64)",
+      "confidence": 0.8906,
+      "top3_matches": [
+        {
+          "glyph_id": "image (64)",
+          "score": 0.8906
+        },
+        {
+          "glyph_id": "image (84)",
+          "score": 0.8848
+        },
+        {
+          "glyph_id": "image (127)",
+          "score": 0.8815
+        }
+      ]
+    },
+    {
+      "char_idx": 172,
+      "line": 7,
+      "pos_in_line": 11,
+      "bbox": {
+        "x": 444,
+        "y": 146,
+        "w": 39,
+        "h": 19
+      },
+      "glyph_id": "image (33)",
+      "confidence": 0.8839,
+      "top3_matches": [
+        {
+          "glyph_id": "image (33)",
+          "score": 0.8839
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.7191
+        },
+        {
+          "glyph_id": "image (17)",
+          "score": 0.6044
+        }
+      ]
+    },
+    {
+      "char_idx": 173,
+      "line": 7,
+      "pos_in_line": 12,
+      "bbox": {
+        "x": 485,
+        "y": 145,
+        "w": 34,
+        "h": 17
+      },
+      "glyph_id": "image (158)",
+      "confidence": 0.901,
+      "top3_matches": [
+        {
+          "glyph_id": "image (158)",
+          "score": 0.901
+        },
+        {
+          "glyph_id": "image (9)",
+          "score": 0.8363
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.836
+        }
+      ]
+    },
+    {
+      "char_idx": 174,
+      "line": 7,
+      "pos_in_line": 13,
+      "bbox": {
+        "x": 521,
+        "y": 146,
+        "w": 12,
+        "h": 18
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.8451,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8451
+        },
+        {
+          "glyph_id": "image (59)",
+          "score": 0.8307
+        },
+        {
+          "glyph_id": "image (151)",
+          "score": 0.8227
+        }
+      ]
+    },
+    {
+      "char_idx": 175,
+      "line": 7,
+      "pos_in_line": 14,
+      "bbox": {
+        "x": 538,
+        "y": 144,
+        "w": 41,
+        "h": 23
+      },
+      "glyph_id": "image (14)",
+      "confidence": 0.7678,
+      "top3_matches": [
+        {
+          "glyph_id": "image (14)",
+          "score": 0.7678
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7661
+        },
+        {
+          "glyph_id": "image (13)",
+          "score": 0.738
+        }
+      ]
+    },
+    {
+      "char_idx": 176,
+      "line": 7,
+      "pos_in_line": 15,
+      "bbox": {
+        "x": 583,
+        "y": 144,
+        "w": 18,
+        "h": 22
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.5263,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5263
+        },
+        {
+          "glyph_id": "image (33)",
+          "score": 0.5177
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.4861
+        }
+      ]
+    },
+    {
+      "char_idx": 177,
+      "line": 7,
+      "pos_in_line": 16,
+      "bbox": {
+        "x": 602,
+        "y": 149,
+        "w": 24,
+        "h": 15
+      },
+      "glyph_id": "image (17)",
+      "confidence": 0.624,
+      "top3_matches": [
+        {
+          "glyph_id": "image (17)",
+          "score": 0.624
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6151
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.6144
+        }
+      ]
+    },
+    {
+      "char_idx": 178,
+      "line": 7,
+      "pos_in_line": 17,
+      "bbox": {
+        "x": 627,
+        "y": 149,
+        "w": 23,
+        "h": 16
+      },
+      "glyph_id": "image (30)",
+      "confidence": 0.8609,
+      "top3_matches": [
+        {
+          "glyph_id": "image (30)",
+          "score": 0.8609
+        },
+        {
+          "glyph_id": "image (2)",
+          "score": 0.8587
+        },
+        {
+          "glyph_id": "image (18)",
+          "score": 0.8459
+        }
+      ]
+    },
+    {
+      "char_idx": 179,
+      "line": 7,
+      "pos_in_line": 18,
+      "bbox": {
+        "x": 652,
+        "y": 144,
+        "w": 12,
+        "h": 22
+      },
+      "glyph_id": "image (18)",
+      "confidence": 0.8656,
+      "top3_matches": [
+        {
+          "glyph_id": "image (18)",
+          "score": 0.8656
+        },
+        {
+          "glyph_id": "image (147)",
+          "score": 0.8563
+        },
+        {
+          "glyph_id": "image (151)",
+          "score": 0.8526
+        }
+      ]
+    },
+    {
+      "char_idx": 180,
+      "line": 7,
+      "pos_in_line": 19,
+      "bbox": {
+        "x": 667,
+        "y": 145,
+        "w": 39,
+        "h": 19
+      },
+      "glyph_id": "image (32)",
+      "confidence": 0.8105,
+      "top3_matches": [
+        {
+          "glyph_id": "image (32)",
+          "score": 0.8105
+        },
+        {
+          "glyph_id": "image (14)",
+          "score": 0.7985
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7936
+        }
+      ]
+    },
+    {
+      "char_idx": 181,
+      "line": 7,
+      "pos_in_line": 20,
+      "bbox": {
+        "x": 707,
+        "y": 145,
+        "w": 32,
+        "h": 20
+      },
+      "glyph_id": "image (27)",
+      "confidence": 0.8768,
+      "top3_matches": [
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8768
+        },
+        {
+          "glyph_id": "image (151)",
+          "score": 0.8507
+        },
+        {
+          "glyph_id": "image (98)",
+          "score": 0.8469
+        }
+      ]
+    },
+    {
+      "char_idx": 182,
+      "line": 7,
+      "pos_in_line": 21,
+      "bbox": {
+        "x": 743,
+        "y": 147,
+        "w": 43,
+        "h": 20
+      },
+      "glyph_id": "image (52)",
+      "confidence": 0.9324,
+      "top3_matches": [
+        {
+          "glyph_id": "image (52)",
+          "score": 0.9324
+        },
+        {
+          "glyph_id": "image (36)",
+          "score": 0.917
+        },
+        {
+          "glyph_id": "image (55)",
+          "score": 0.9152
+        }
+      ]
+    },
+    {
+      "char_idx": 183,
+      "line": 7,
+      "pos_in_line": 22,
+      "bbox": {
+        "x": 790,
+        "y": 144,
+        "w": 38,
+        "h": 23
+      },
+      "glyph_id": "image (27)",
+      "confidence": 0.8495,
+      "top3_matches": [
+        {
+          "glyph_id": "image (27)",
+          "score": 0.8495
+        },
+        {
+          "glyph_id": "image (95)",
+          "score": 0.8401
+        },
+        {
+          "glyph_id": "image (164)",
+          "score": 0.8305
+        }
+      ]
+    },
+    {
+      "char_idx": 184,
+      "line": 7,
+      "pos_in_line": 23,
+      "bbox": {
+        "x": 831,
+        "y": 147,
+        "w": 38,
+        "h": 19
+      },
+      "glyph_id": "image (26)",
+      "confidence": 0.9268,
+      "top3_matches": [
+        {
+          "glyph_id": "image (26)",
+          "score": 0.9268
+        },
+        {
+          "glyph_id": "image (143)",
+          "score": 0.9194
+        },
+        {
+          "glyph_id": "image (22)",
+          "score": 0.9104
+        }
+      ]
+    },
+    {
+      "char_idx": 185,
+      "line": 7,
+      "pos_in_line": 24,
+      "bbox": {
+        "x": 871,
+        "y": 146,
+        "w": 45,
+        "h": 19
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.4194,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.4194
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.416
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.4066
+        }
+      ]
+    },
+    {
+      "char_idx": 186,
+      "line": 7,
+      "pos_in_line": 25,
+      "bbox": {
+        "x": 920,
+        "y": 147,
+        "w": 39,
+        "h": 17
+      },
+      "glyph_id": "image (99)",
+      "confidence": 0.874,
+      "top3_matches": [
+        {
+          "glyph_id": "image (99)",
+          "score": 0.874
+        },
+        {
+          "glyph_id": "image (44)",
+          "score": 0.873
+        },
+        {
+          "glyph_id": "image (26)",
+          "score": 0.8693
+        }
+      ]
+    },
+    {
+      "char_idx": 187,
+      "line": 7,
+      "pos_in_line": 26,
+      "bbox": {
+        "x": 961,
+        "y": 147,
+        "w": 15,
+        "h": 19
+      },
+      "glyph_id": "image (96)",
+      "confidence": 0.8836,
+      "top3_matches": [
+        {
+          "glyph_id": "image (96)",
+          "score": 0.8836
+        },
+        {
+          "glyph_id": "image (122)",
+          "score": 0.8794
+        },
+        {
+          "glyph_id": "image (126)",
+          "score": 0.8578
+        }
+      ]
+    },
+    {
+      "char_idx": 188,
+      "line": 7,
+      "pos_in_line": 27,
+      "bbox": {
+        "x": 978,
+        "y": 144,
+        "w": 77,
+        "h": 23
+      },
+      "glyph_id": "image (41)",
+      "confidence": 0.9223,
+      "top3_matches": [
+        {
+          "glyph_id": "image (41)",
+          "score": 0.9223
+        }
+      ]
+    },
+    {
+      "char_idx": 189,
+      "line": 8,
+      "pos_in_line": 1,
+      "bbox": {
+        "x": 0,
+        "y": 167,
+        "w": 11,
+        "h": 19
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.4411,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.4411
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.43
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.41
+        }
+      ]
+    },
+    {
+      "char_idx": 190,
+      "line": 8,
+      "pos_in_line": 2,
+      "bbox": {
+        "x": 24,
+        "y": 169,
+        "w": 38,
+        "h": 17
+      },
+      "glyph_id": "image (99)",
+      "confidence": 0.9252,
+      "top3_matches": [
+        {
+          "glyph_id": "image (99)",
+          "score": 0.9252
+        },
+        {
+          "glyph_id": "image (26)",
+          "score": 0.8876
+        },
+        {
+          "glyph_id": "image (22)",
+          "score": 0.8839
+        }
+      ]
+    },
+    {
+      "char_idx": 191,
+      "line": 8,
+      "pos_in_line": 3,
+      "bbox": {
+        "x": 64,
+        "y": 167,
+        "w": 43,
+        "h": 19
+      },
+      "glyph_id": "image (160)",
+      "confidence": 0.9272,
+      "top3_matches": [
+        {
+          "glyph_id": "image (160)",
+          "score": 0.9272
+        },
+        {
+          "glyph_id": "image (43)",
+          "score": 0.9251
+        },
+        {
+          "glyph_id": "image (92)",
+          "score": 0.92
+        }
+      ]
+    },
+    {
+      "char_idx": 192,
+      "line": 8,
+      "pos_in_line": 4,
+      "bbox": {
+        "x": 114,
+        "y": 167,
+        "w": 28,
+        "h": 19
+      },
+      "glyph_id": "image (148)",
+      "confidence": 0.8247,
+      "top3_matches": [
+        {
+          "glyph_id": "image (148)",
+          "score": 0.8247
+        },
+        {
+          "glyph_id": "image (109)",
+          "score": 0.8029
+        },
+        {
+          "glyph_id": "image (108)",
+          "score": 0.7998
+        }
+      ]
+    },
+    {
+      "char_idx": 193,
+      "line": 8,
+      "pos_in_line": 5,
+      "bbox": {
+        "x": 144,
+        "y": 167,
+        "w": 20,
+        "h": 19
+      },
+      "glyph_id": "image (8)",
+      "confidence": 0.8106,
+      "top3_matches": [
+        {
+          "glyph_id": "image (8)",
+          "score": 0.8106
+        },
+        {
+          "glyph_id": "image (111)",
+          "score": 0.783
+        },
+        {
+          "glyph_id": "image (17)",
+          "score": 0.782
+        }
+      ]
+    },
+    {
+      "char_idx": 194,
+      "line": 8,
+      "pos_in_line": 6,
+      "bbox": {
+        "x": 165,
+        "y": 169,
+        "w": 35,
+        "h": 17
+      },
+      "glyph_id": "image (22)",
+      "confidence": 0.9334,
+      "top3_matches": [
+        {
+          "glyph_id": "image (22)",
+          "score": 0.9334
+        },
+        {
+          "glyph_id": "image (26)",
+          "score": 0.9178
+        },
+        {
+          "glyph_id": "image (99)",
+          "score": 0.9103
+        }
+      ]
+    },
+    {
+      "char_idx": 195,
+      "line": 8,
+      "pos_in_line": 7,
+      "bbox": {
+        "x": 202,
+        "y": 167,
+        "w": 32,
+        "h": 19
+      },
+      "glyph_id": "image (52)",
+      "confidence": 0.9351,
+      "top3_matches": [
+        {
+          "glyph_id": "image (52)",
+          "score": 0.9351
+        },
+        {
+          "glyph_id": "image (90)",
+          "score": 0.9151
+        },
+        {
+          "glyph_id": "image (163)",
+          "score": 0.915
+        }
+      ]
+    },
+    {
+      "char_idx": 196,
+      "line": 8,
+      "pos_in_line": 8,
+      "bbox": {
+        "x": 237,
+        "y": 171,
+        "w": 26,
+        "h": 15
+      },
+      "glyph_id": "image (38)",
+      "confidence": 0.7277,
+      "top3_matches": [
+        {
+          "glyph_id": "image (38)",
+          "score": 0.7277
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.7228
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5121
+        }
+      ]
+    },
+    {
+      "char_idx": 197,
+      "line": 8,
+      "pos_in_line": 9,
+      "bbox": {
+        "x": 266,
+        "y": 168,
+        "w": 41,
+        "h": 18
+      },
+      "glyph_id": "image (4)",
+      "confidence": 0.9051,
+      "top3_matches": [
+        {
+          "glyph_id": "image (4)",
+          "score": 0.9051
+        },
+        {
+          "glyph_id": "image (29)",
+          "score": 0.8932
+        },
+        {
+          "glyph_id": "image (10)",
+          "score": 0.8911
+        }
+      ]
+    },
+    {
+      "char_idx": 198,
+      "line": 8,
+      "pos_in_line": 10,
+      "bbox": {
+        "x": 310,
+        "y": 169,
+        "w": 20,
+        "h": 17
+      },
+      "glyph_id": "image (61)",
+      "confidence": 0.8826,
+      "top3_matches": [
+        {
+          "glyph_id": "image (61)",
+          "score": 0.8826
+        },
+        {
+          "glyph_id": "image (110)",
+          "score": 0.8795
+        },
+        {
+          "glyph_id": "image (105)",
+          "score": 0.8778
+        }
+      ]
+    },
+    {
+      "char_idx": 199,
+      "line": 8,
+      "pos_in_line": 11,
+      "bbox": {
+        "x": 332,
+        "y": 169,
+        "w": 37,
+        "h": 17
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.5315,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.5315
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5298
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.5184
+        }
+      ]
+    },
+    {
+      "char_idx": 200,
+      "line": 8,
+      "pos_in_line": 12,
+      "bbox": {
+        "x": 371,
+        "y": 172,
+        "w": 21,
+        "h": 13
+      },
+      "glyph_id": "image (5)",
+      "confidence": 0.9129,
+      "top3_matches": [
+        {
+          "glyph_id": "image (5)",
+          "score": 0.9129
+        },
+        {
+          "glyph_id": "image (15)",
+          "score": 0.9105
+        },
+        {
+          "glyph_id": "image (3)",
+          "score": 0.9083
+        }
+      ]
+    },
+    {
+      "char_idx": 201,
+      "line": 8,
+      "pos_in_line": 13,
+      "bbox": {
+        "x": 394,
+        "y": 171,
+        "w": 21,
+        "h": 14
+      },
+      "glyph_id": "image (35)",
+      "confidence": 0.9355,
+      "top3_matches": [
+        {
+          "glyph_id": "image (35)",
+          "score": 0.9355
+        },
+        {
+          "glyph_id": "image (39)",
+          "score": 0.9317
+        },
+        {
+          "glyph_id": "image (104)",
+          "score": 0.922
+        }
+      ]
+    },
+    {
+      "char_idx": 202,
+      "line": 8,
+      "pos_in_line": 14,
+      "bbox": {
+        "x": 418,
+        "y": 173,
+        "w": 36,
+        "h": 13
+      },
+      "glyph_id": "image (116)",
+      "confidence": 0.7742,
+      "top3_matches": [
+        {
+          "glyph_id": "image (116)",
+          "score": 0.7742
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7601
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.7174
+        }
+      ]
+    },
+    {
+      "char_idx": 203,
+      "line": 8,
+      "pos_in_line": 15,
+      "bbox": {
+        "x": 459,
+        "y": 169,
+        "w": 120,
+        "h": 17
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.7758,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.7758
+        },
+        {
+          "glyph_id": "image (41)",
+          "score": 0.7664
+        },
+        {
+          "glyph_id": "image (54)",
+          "score": 0.7537
+        }
+      ]
+    },
+    {
+      "char_idx": 204,
+      "line": 8,
+      "pos_in_line": 16,
+      "bbox": {
+        "x": 583,
+        "y": 169,
+        "w": 49,
+        "h": 17
+      },
+      "glyph_id": "image (129)",
+      "confidence": 0.7797,
+      "top3_matches": [
+        {
+          "glyph_id": "image (129)",
+          "score": 0.7797
+        },
+        {
+          "glyph_id": "image (27)",
+          "score": 0.7628
+        },
+        {
+          "glyph_id": "image (164)",
+          "score": 0.749
+        }
+      ]
+    },
+    {
+      "char_idx": 205,
+      "line": 8,
+      "pos_in_line": 17,
+      "bbox": {
+        "x": 634,
+        "y": 172,
+        "w": 10,
+        "h": 14
+      },
+      "glyph_id": "image (104)",
+      "confidence": 0.9155,
+      "top3_matches": [
+        {
+          "glyph_id": "image (104)",
+          "score": 0.9155
+        },
+        {
+          "glyph_id": "image (39)",
+          "score": 0.8828
+        },
+        {
+          "glyph_id": "image (45)",
+          "score": 0.8822
+        }
+      ]
+    },
+    {
+      "char_idx": 206,
+      "line": 8,
+      "pos_in_line": 18,
+      "bbox": {
+        "x": 650,
+        "y": 172,
+        "w": 26,
+        "h": 14
+      },
+      "glyph_id": "image (60)",
+      "confidence": 0.8779,
+      "top3_matches": [
+        {
+          "glyph_id": "image (60)",
+          "score": 0.8779
+        },
+        {
+          "glyph_id": "image (59)",
+          "score": 0.8637
+        },
+        {
+          "glyph_id": "image (151)",
+          "score": 0.8398
+        }
+      ]
+    },
+    {
+      "char_idx": 207,
+      "line": 8,
+      "pos_in_line": 19,
+      "bbox": {
+        "x": 682,
+        "y": 171,
+        "w": 21,
+        "h": 13
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.7901,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.7901
+        },
+        {
+          "glyph_id": "image (111)",
+          "score": 0.7357
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7268
+        }
+      ]
+    },
+    {
+      "char_idx": 208,
+      "line": 8,
+      "pos_in_line": 20,
+      "bbox": {
+        "x": 707,
+        "y": 170,
+        "w": 33,
+        "h": 16
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.7498,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7498
+        },
+        {
+          "glyph_id": "image (13)",
+          "score": 0.7024
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.6948
+        }
+      ]
+    },
+    {
+      "char_idx": 209,
+      "line": 8,
+      "pos_in_line": 21,
+      "bbox": {
+        "x": 743,
+        "y": 167,
+        "w": 28,
+        "h": 19
+      },
+      "glyph_id": "image (3)",
+      "confidence": 0.9506,
+      "top3_matches": [
+        {
+          "glyph_id": "image (3)",
+          "score": 0.9506
+        },
+        {
+          "glyph_id": "image (25)",
+          "score": 0.9282
+        },
+        {
+          "glyph_id": "image (21)",
+          "score": 0.9194
+        }
+      ]
+    },
+    {
+      "char_idx": 210,
+      "line": 8,
+      "pos_in_line": 22,
+      "bbox": {
+        "x": 775,
+        "y": 170,
+        "w": 22,
+        "h": 16
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.5341,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5341
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.4532
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.4386
+        }
+      ]
+    },
+    {
+      "char_idx": 211,
+      "line": 8,
+      "pos_in_line": 23,
+      "bbox": {
+        "x": 799,
+        "y": 167,
+        "w": 99,
+        "h": 19
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.872,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.872
+        },
+        {
+          "glyph_id": "image (54)",
+          "score": 0.8521
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.8463
+        }
+      ]
+    },
+    {
+      "char_idx": 212,
+      "line": 8,
+      "pos_in_line": 24,
+      "bbox": {
+        "x": 907,
+        "y": 167,
+        "w": 141,
+        "h": 19
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.7658,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.7658
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.7522
+        },
+        {
+          "glyph_id": "image (54)",
+          "score": 0.7508
+        }
+      ]
+    },
+    {
+      "char_idx": 213,
+      "line": 9,
+      "pos_in_line": 1,
+      "bbox": {
+        "x": 0,
+        "y": 186,
+        "w": 13,
+        "h": 26
+      },
+      "glyph_id": "image (161)",
+      "confidence": 0.5956,
+      "top3_matches": [
+        {
+          "glyph_id": "image (161)",
+          "score": 0.5956
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.5675
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.4964
+        }
+      ]
+    },
+    {
+      "char_idx": 214,
+      "line": 9,
+      "pos_in_line": 2,
+      "bbox": {
+        "x": 22,
+        "y": 186,
+        "w": 39,
+        "h": 26
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.7058,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.7058
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.649
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.5953
+        }
+      ]
+    },
+    {
+      "char_idx": 215,
+      "line": 9,
+      "pos_in_line": 3,
+      "bbox": {
+        "x": 62,
+        "y": 186,
+        "w": 85,
+        "h": 26
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.791,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.791
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.7789
+        },
+        {
+          "glyph_id": "image (54)",
+          "score": 0.7578
+        }
+      ]
+    },
+    {
+      "char_idx": 216,
+      "line": 9,
+      "pos_in_line": 4,
+      "bbox": {
+        "x": 150,
+        "y": 186,
+        "w": 16,
+        "h": 25
+      },
+      "glyph_id": "image (81)",
+      "confidence": 0.9125,
+      "top3_matches": [
+        {
+          "glyph_id": "image (81)",
+          "score": 0.9125
+        },
+        {
+          "glyph_id": "image (139)",
+          "score": 0.9043
+        },
+        {
+          "glyph_id": "image (72)",
+          "score": 0.9017
+        }
+      ]
+    },
+    {
+      "char_idx": 217,
+      "line": 9,
+      "pos_in_line": 5,
+      "bbox": {
+        "x": 167,
+        "y": 186,
+        "w": 25,
+        "h": 26
+      },
+      "glyph_id": "image (40)",
+      "confidence": 0.8879,
+      "top3_matches": [
+        {
+          "glyph_id": "image (40)",
+          "score": 0.8879
+        },
+        {
+          "glyph_id": "image (42)",
+          "score": 0.8806
+        },
+        {
+          "glyph_id": "image (55)",
+          "score": 0.8728
+        }
+      ]
+    },
+    {
+      "char_idx": 218,
+      "line": 9,
+      "pos_in_line": 6,
+      "bbox": {
+        "x": 194,
+        "y": 196,
+        "w": 24,
+        "h": 15
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.7167,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7167
+        },
+        {
+          "glyph_id": "image (32)",
+          "score": 0.664
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.6583
+        }
+      ]
+    },
+    {
+      "char_idx": 219,
+      "line": 9,
+      "pos_in_line": 7,
+      "bbox": {
+        "x": 219,
+        "y": 190,
+        "w": 16,
+        "h": 21
+      },
+      "glyph_id": "image (124)",
+      "confidence": 0.9183,
+      "top3_matches": [
+        {
+          "glyph_id": "image (124)",
+          "score": 0.9183
+        },
+        {
+          "glyph_id": "image (137)",
+          "score": 0.8973
+        },
+        {
+          "glyph_id": "image (91)",
+          "score": 0.886
+        }
+      ]
+    },
+    {
+      "char_idx": 220,
+      "line": 9,
+      "pos_in_line": 8,
+      "bbox": {
+        "x": 237,
+        "y": 186,
+        "w": 55,
+        "h": 26
+      },
+      "glyph_id": "image (87)",
+      "confidence": 0.9235,
+      "top3_matches": [
+        {
+          "glyph_id": "image (87)",
+          "score": 0.9235
+        },
+        {
+          "glyph_id": "image (48)",
+          "score": 0.922
+        },
+        {
+          "glyph_id": "image (163)",
+          "score": 0.9154
+        }
+      ]
+    },
+    {
+      "char_idx": 221,
+      "line": 9,
+      "pos_in_line": 9,
+      "bbox": {
+        "x": 293,
+        "y": 186,
+        "w": 20,
+        "h": 26
+      },
+      "glyph_id": "image (125)",
+      "confidence": 0.918,
+      "top3_matches": [
+        {
+          "glyph_id": "image (125)",
+          "score": 0.918
+        },
+        {
+          "glyph_id": "image (124)",
+          "score": 0.9089
+        },
+        {
+          "glyph_id": "image (91)",
+          "score": 0.9032
+        }
+      ]
+    },
+    {
+      "char_idx": 222,
+      "line": 9,
+      "pos_in_line": 10,
+      "bbox": {
+        "x": 320,
+        "y": 189,
+        "w": 30,
+        "h": 18
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.7905,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7905
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.7663
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.7286
+        }
+      ]
+    },
+    {
+      "char_idx": 223,
+      "line": 9,
+      "pos_in_line": 11,
+      "bbox": {
+        "x": 351,
+        "y": 186,
+        "w": 23,
+        "h": 21
+      },
+      "glyph_id": "image (96)",
+      "confidence": 0.8485,
+      "top3_matches": [
+        {
+          "glyph_id": "image (96)",
+          "score": 0.8485
+        },
+        {
+          "glyph_id": "image (88)",
+          "score": 0.848
+        },
+        {
+          "glyph_id": "image (86)",
+          "score": 0.8456
+        }
+      ]
+    },
+    {
+      "char_idx": 224,
+      "line": 9,
+      "pos_in_line": 12,
+      "bbox": {
+        "x": 374,
+        "y": 190,
+        "w": 7,
+        "h": 21
+      },
+      "glyph_id": "image (129)",
+      "confidence": 0.8631,
+      "top3_matches": [
+        {
+          "glyph_id": "image (129)",
+          "score": 0.8631
+        },
+        {
+          "glyph_id": "image (47)",
+          "score": 0.8578
+        },
+        {
+          "glyph_id": "image (127)",
+          "score": 0.8282
+        }
+      ]
+    },
+    {
+      "char_idx": 225,
+      "line": 9,
+      "pos_in_line": 13,
+      "bbox": {
+        "x": 384,
+        "y": 190,
+        "w": 29,
+        "h": 21
+      },
+      "glyph_id": "image (44)",
+      "confidence": 0.9257,
+      "top3_matches": [
+        {
+          "glyph_id": "image (44)",
+          "score": 0.9257
+        },
+        {
+          "glyph_id": "image (68)",
+          "score": 0.8899
+        },
+        {
+          "glyph_id": "image (72)",
+          "score": 0.8846
+        }
+      ]
+    },
+    {
+      "char_idx": 226,
+      "line": 9,
+      "pos_in_line": 14,
+      "bbox": {
+        "x": 416,
+        "y": 188,
+        "w": 10,
+        "h": 22
+      },
+      "glyph_id": "image (104)",
+      "confidence": 0.8926,
+      "top3_matches": [
+        {
+          "glyph_id": "image (104)",
+          "score": 0.8926
+        },
+        {
+          "glyph_id": "image (82)",
+          "score": 0.8871
+        },
+        {
+          "glyph_id": "image (139)",
+          "score": 0.8855
+        }
+      ]
+    },
+    {
+      "char_idx": 227,
+      "line": 9,
+      "pos_in_line": 15,
+      "bbox": {
+        "x": 428,
+        "y": 195,
+        "w": 20,
+        "h": 11
+      },
+      "glyph_id": "image (38)",
+      "confidence": 0.7594,
+      "top3_matches": [
+        {
+          "glyph_id": "image (38)",
+          "score": 0.7594
+        },
+        {
+          "glyph_id": "image (19)",
+          "score": 0.7444
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.5315
+        }
+      ]
+    },
+    {
+      "char_idx": 228,
+      "line": 9,
+      "pos_in_line": 16,
+      "bbox": {
+        "x": 452,
+        "y": 186,
+        "w": 49,
+        "h": 22
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.6955,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.6955
+        },
+        {
+          "glyph_id": "image (138)",
+          "score": 0.6456
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.6441
+        }
+      ]
+    },
+    {
+      "char_idx": 229,
+      "line": 9,
+      "pos_in_line": 17,
+      "bbox": {
+        "x": 502,
+        "y": 186,
+        "w": 64,
+        "h": 25
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.9349,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.9349
+        },
+        {
+          "glyph_id": "image (54)",
+          "score": 0.8931
+        }
+      ]
+    },
+    {
+      "char_idx": 230,
+      "line": 9,
+      "pos_in_line": 18,
+      "bbox": {
+        "x": 570,
+        "y": 186,
+        "w": 66,
+        "h": 26
+      },
+      "glyph_id": "image (27)",
+      "confidence": 0.7667,
+      "top3_matches": [
+        {
+          "glyph_id": "image (27)",
+          "score": 0.7667
+        },
+        {
+          "glyph_id": "image (140)",
+          "score": 0.7653
+        },
+        {
+          "glyph_id": "image (148)",
+          "score": 0.7418
+        }
+      ]
+    },
+    {
+      "char_idx": 231,
+      "line": 9,
+      "pos_in_line": 19,
+      "bbox": {
+        "x": 639,
+        "y": 186,
+        "w": 41,
+        "h": 24
+      },
+      "glyph_id": "image (140)",
+      "confidence": 0.675,
+      "top3_matches": [
+        {
+          "glyph_id": "image (140)",
+          "score": 0.675
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.626
+        },
+        {
+          "glyph_id": "image (116)",
+          "score": 0.6023
+        }
+      ]
+    },
+    {
+      "char_idx": 232,
+      "line": 9,
+      "pos_in_line": 20,
+      "bbox": {
+        "x": 683,
+        "y": 191,
+        "w": 40,
+        "h": 19
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.6048,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.6048
+        },
+        {
+          "glyph_id": "image (71)",
+          "score": 0.5941
+        },
+        {
+          "glyph_id": "image (38)",
+          "score": 0.5736
+        }
+      ]
+    },
+    {
+      "char_idx": 233,
+      "line": 9,
+      "pos_in_line": 21,
+      "bbox": {
+        "x": 726,
+        "y": 186,
+        "w": 15,
+        "h": 21
+      },
+      "glyph_id": "image (72)",
+      "confidence": 0.9369,
+      "top3_matches": [
+        {
+          "glyph_id": "image (72)",
+          "score": 0.9369
+        },
+        {
+          "glyph_id": "image (139)",
+          "score": 0.9234
+        },
+        {
+          "glyph_id": "image (35)",
+          "score": 0.9109
+        }
+      ]
+    },
+    {
+      "char_idx": 234,
+      "line": 9,
+      "pos_in_line": 22,
+      "bbox": {
+        "x": 744,
+        "y": 186,
+        "w": 15,
+        "h": 23
+      },
+      "glyph_id": "image (101)",
+      "confidence": 0.8527,
+      "top3_matches": [
+        {
+          "glyph_id": "image (101)",
+          "score": 0.8527
+        },
+        {
+          "glyph_id": "image (111)",
+          "score": 0.8481
+        },
+        {
+          "glyph_id": "image (8)",
+          "score": 0.8475
+        }
+      ]
+    },
+    {
+      "char_idx": 235,
+      "line": 9,
+      "pos_in_line": 23,
+      "bbox": {
+        "x": 760,
+        "y": 186,
+        "w": 15,
+        "h": 22
+      },
+      "glyph_id": "image (14)",
+      "confidence": 0.812,
+      "top3_matches": [
+        {
+          "glyph_id": "image (14)",
+          "score": 0.812
+        },
+        {
+          "glyph_id": "image (34)",
+          "score": 0.7837
+        },
+        {
+          "glyph_id": "image (101)",
+          "score": 0.7686
+        }
+      ]
+    },
+    {
+      "char_idx": 236,
+      "line": 9,
+      "pos_in_line": 24,
+      "bbox": {
+        "x": 778,
+        "y": 196,
+        "w": 21,
+        "h": 14
+      },
+      "glyph_id": "image (115)",
+      "confidence": 0.5938,
+      "top3_matches": [
+        {
+          "glyph_id": "image (115)",
+          "score": 0.5938
+        },
+        {
+          "glyph_id": "image (33)",
+          "score": 0.5437
+        },
+        {
+          "glyph_id": "image (28)",
+          "score": 0.446
+        }
+      ]
+    },
+    {
+      "char_idx": 237,
+      "line": 9,
+      "pos_in_line": 25,
+      "bbox": {
+        "x": 801,
+        "y": 186,
+        "w": 30,
+        "h": 23
+      },
+      "glyph_id": "image (3)",
+      "confidence": 0.8548,
+      "top3_matches": [
+        {
+          "glyph_id": "image (3)",
+          "score": 0.8548
+        },
+        {
+          "glyph_id": "image (135)",
+          "score": 0.8418
+        },
+        {
+          "glyph_id": "image (29)",
+          "score": 0.8404
+        }
+      ]
+    },
+    {
+      "char_idx": 238,
+      "line": 9,
+      "pos_in_line": 26,
+      "bbox": {
+        "x": 833,
+        "y": 186,
+        "w": 22,
+        "h": 22
+      },
+      "glyph_id": "image (3)",
+      "confidence": 0.8873,
+      "top3_matches": [
+        {
+          "glyph_id": "image (3)",
+          "score": 0.8873
+        },
+        {
+          "glyph_id": "image (114)",
+          "score": 0.8861
+        },
+        {
+          "glyph_id": "image (57)",
+          "score": 0.883
+        }
+      ]
+    },
+    {
+      "char_idx": 239,
+      "line": 9,
+      "pos_in_line": 27,
+      "bbox": {
+        "x": 857,
+        "y": 186,
+        "w": 26,
+        "h": 26
+      },
+      "glyph_id": "image (138)",
+      "confidence": 0.8244,
+      "top3_matches": [
+        {
+          "glyph_id": "image (138)",
+          "score": 0.8244
+        },
+        {
+          "glyph_id": "image (17)",
+          "score": 0.8054
+        },
+        {
+          "glyph_id": "image (134)",
+          "score": 0.7583
+        }
+      ]
+    },
+    {
+      "char_idx": 240,
+      "line": 9,
+      "pos_in_line": 28,
+      "bbox": {
+        "x": 888,
+        "y": 186,
+        "w": 71,
+        "h": 26
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.8903,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.8903
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.8895
+        },
+        {
+          "glyph_id": "image (85)",
+          "score": 0.8891
+        }
+      ]
+    },
+    {
+      "char_idx": 241,
+      "line": 9,
+      "pos_in_line": 29,
+      "bbox": {
+        "x": 963,
+        "y": 186,
+        "w": 10,
+        "h": 26
+      },
+      "glyph_id": "image (123)",
+      "confidence": 0.5679,
+      "top3_matches": [
+        {
+          "glyph_id": "image (123)",
+          "score": 0.5679
+        },
+        {
+          "glyph_id": "image (33)",
+          "score": 0.4958
+        },
+        {
+          "glyph_id": "image (115)",
+          "score": 0.488
+        }
+      ]
+    },
+    {
+      "char_idx": 242,
+      "line": 9,
+      "pos_in_line": 30,
+      "bbox": {
+        "x": 974,
+        "y": 186,
+        "w": 75,
+        "h": 26
+      },
+      "glyph_id": "image (20)",
+      "confidence": 0.8719,
+      "top3_matches": [
+        {
+          "glyph_id": "image (20)",
+          "score": 0.8719
+        },
+        {
+          "glyph_id": "image (41)",
+          "score": 0.8663
+        },
+        {
+          "glyph_id": "image (157)",
+          "score": 0.8581
+        }
+      ]
+    },
+    {
+      "char_idx": 243,
+      "line": 9,
+      "pos_in_line": 31,
+      "bbox": {
+        "x": 1058,
+        "y": 186,
+        "w": 6,
+        "h": 26
+      },
+      "glyph_id": "image (28)",
+      "confidence": 0.6821,
+      "top3_matches": [
+        {
+          "glyph_id": "image (28)",
+          "score": 0.6821
+        },
+        {
+          "glyph_id": "image (123)",
+          "score": 0.6622
+        },
+        {
+          "glyph_id": "image (71)",
+          "score": 0.4798
+        }
+      ]
+    }
+  ]
+}
